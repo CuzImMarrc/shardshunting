@@ -29,6 +29,9 @@ python3 -m http.server 8000
 Einen API-Key von [developer.hypixel.net](https://developer.hypixel.net/dashboard) und im Spiel
 freigegebene API-Einstellungen. Ohne Freigabe liefert Hypixel leere Profildaten.
 
+Ohne Key geht „Alle Shards ohne Profil ansehen": dieselbe Übersicht mit Filtern, Fundorten und
+Fusionen, nur ohne eigenen Fortschritt.
+
 ## Daten aktualisieren
 
 `shards.json` enthält alle Shards mit Rarity, Kategorie, Familie, Attribut, den In-Game-Zeilen
@@ -41,7 +44,21 @@ python3 build_data.py
 Das Skript zieht die Daten aus dem offenen
 [SkyShards-Datensatz](https://github.com/Campionnn/SkyShards) und dem
 [NEU-Repo](https://github.com/NotEnoughUpdates/NotEnoughUpdates-REPO) und schreibt `shards.json`
-und `recipes.json` neu. Sonst muss nichts angefasst werden.
+und `recipes.json` neu. Danach `VERSION` in `app.js` und die beiden `?v=` in `index.html`
+hochzählen, sonst zeigen Browser noch die alten Dateien.
+
+SkyShards zieht nach einem Update oft erst später nach als das NEU-Repo. Dafür gibt es in
+`build_data.py` zwei Stellen:
+
+- **`SUPPLEMENT`**: Shards, die SkyShards noch nicht kennt. Das Skript übernimmt sie automatisch aus
+  dem NEU-Repo. Fundort, Bereich und ein `twin` stehen hier von Hand. Der Zwilling ist ein Shard mit
+  gleicher Rarity, Kategorie, Familie und Menge; dessen Kombis gelten als Zutat auch für den neuen.
+  Aktuell betrifft das Packmaster (0.28, Zwilling Paragon).
+- **`EFFECT_FROM_NEU`**: Shards, deren Effekt ein Update geändert hat, während SkyShards noch den
+  alten Text führt.
+
+Am Ende meldet das Skript, welche Shards ergänzt wurden, welche Einträge überflüssig geworden sind
+und bei welchen Effekten sich die Quellen widersprechen.
 
 ## Köpfe
 
@@ -82,22 +99,41 @@ sie für Slot 1 und Slot 2 alle Shards auf, die dort tatsächlich hineinpassen �
 davon schon in der eigenen Hunting Box liegt. Ein Klick auf einen Kandidaten springt zu dessen
 Details, so lässt sich eine Fusionskette rückwärts verfolgen.
 
-Nur rund 100 der 325 Shards haben eine solche allgemeine Regel. Die übrigen entstehen aus festen
-Kombinationen — die stehen in `recipes.json` und werden erst beim ersten Klick auf eine Karte
-nachgeladen (~165 KB gzip). Für diese Shards zeigt die Detailansicht statt der Slots die komplette
-Kombiliste, mit Filter auf das, was man sofort fusen kann.
+Nur rund 100 der 326 Shards haben eine solche allgemeine Regel, die übrigen entstehen aus festen
+Kombinationen. Die Regel allein reicht aber nicht: Passt eine Paarung auf mehrere Fusionen, haben
+andere Vorrang, und es kommt etwas anderes heraus (rund 12 % der Paarungen, die eine Regel zulässt).
+Deshalb stehen in `recipes.json` die echten Kombis für alle Shards. Die Datei wird im Hintergrund
+nachgeladen (~75 KB gzip), das Format:
+
+- `ids`: Liste der Shard-IDs. Die Kombis nennen nur die Position in dieser Liste.
+- `combos`: Ziel → Menge → `[[a, b1, b2, ...], ...]`, gelesen als a+b1, a+b2, ...
 
 Die Regeln stehen maschinenlesbar in `shards.json` unter `fuse_inputs`, z.B.
 `["Forest&Legendary", "Elemental&Epic+"]`. Die Syntax: `&` = und, `|` = oder, `X+` = X oder höher,
 `Name Shard` = genau dieser Shard, `Mining` oder `Mining Shards` = Attribut-Bereich Mining (die
 Quelle schreibt das mal so, mal so). Ausgewertet wird das in `app.js` in `matchesRule()`.
 
-## „Jetzt fusebar"
+## „Jetzt fusebar“
 
-Der erste Tab zeigt alle Shards, die sich mit dem aktuellen Inhalt der Hunting Box sofort fusen
-lassen. Pro Zutat wird deren `fuse_amount` verbraucht (2 oder 5 Stück, steht in `shards.json`);
-zweimal derselbe Shard braucht entsprechend die doppelte Menge. Der Tab lädt `recipes.json` im
-Hintergrund und zeigt so lange `…` als Zahl.
+Der Tab zeigt alle Shards, die sich mit dem aktuellen Inhalt der Hunting Box sofort fusen lassen.
+Pro Zutat wird deren `fuse_amount` verbraucht (2 oder 5 Stück, steht in `shards.json`); zweimal
+derselbe Shard braucht entsprechend die doppelte Menge. Solange `recipes.json` lädt, steht `…` als
+Zahl im Tab.
+
+Vorn stehen Kombis, die nur Überschuss verbrauchen, also Shards, die beim Syphonen nichts mehr
+bringen (grüner Punkt). Ein goldener Punkt heißt: Die Fusion kostet Shards, die du noch syphonen
+könntest.
+
+## Schnellster Weg
+
+Die Detailansicht rechnet aus, was man jagen und in welcher Reihenfolge fusen muss, um einen Shard
+am schnellsten zu bekommen: wahlweise für 1 Stück, bis zum nächsten Level oder bis Level 10.
+Überschuss aus der eigenen Box wird abgezogen. Ist selbst jagen am schnellsten, fehlt der Block.
+
+Grundlage sind die Raten aus dem SkyShards-Datensatz (`rate` in `shards.json`, Shards pro Stunde,
+ohne Hunting Fortune). Das sind Bestwerte mit Top-Ausrüstung: zum Vergleichen gut, als Prognose zu
+optimistisch. Einige Boss-, Dungeon- und Kuudra-Shards haben dort keine Rate, die Seite weist dann
+darauf hin. Gerechnet wird in `app.js` in `computeWays()` und `planWay()`.
 
 ## Attribut-IDs
 
@@ -119,8 +155,9 @@ nur 24. Die Tabelle steht in `app.js` unter `LEVEL_COSTS`.
 
 ## Grenzen
 
-- Die Fusions-Beispiele sind Kombis aus dem SkyShards-Datensatz, bevorzugt aus Zutaten, die man
-  selbst jagen kann. Sie sind nicht auf Kosten optimiert — das Ziel war Ironman-Tauglichkeit.
+- Die „Fertigen Kombis" auf den Karten sind Beispiele aus dem SkyShards-Datensatz, bevorzugt aus
+  Zutaten, die man selbst jagen kann. Auf Zeit optimiert ist nur der „Schnellste Weg", Bazaar-Preise
+  spielen nirgends eine Rolle — das Ziel war Ironman-Tauglichkeit.
 - „Attribut-Bereich" (Foraging, Fishing, …) sagt, wofür das Attribut gut ist, nicht wo der Shard
   herkommt. Wo er herkommt, steht in der Zeile „So bekommst du ihn".
 - Nicht mit Hypixel affiliiert.

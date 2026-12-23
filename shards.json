@@ -19,6 +19,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Forest Category and Common with Uncommon or higher."
   ],
@@ -52,6 +53,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Water Category and Common with Uncommon or higher."
   ],
@@ -85,6 +87,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Combat Category and Common with Uncommon or higher."
   ],
@@ -122,6 +125,7 @@
    "Found in Fig and Mangrove Tree Gifts."
   ],
   "obtainable_directly": true,
+  "rate": 216,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -158,6 +162,7 @@
    "Catch with a Fishing Net."
   ],
   "obtainable_directly": true,
+  "rate": 1050,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -192,6 +197,7 @@
    "Charm Howling Spirit or Pack Spirit."
   ],
   "obtainable_directly": true,
+  "rate": 850,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -227,6 +233,7 @@
    "Found in Fig and Mangrove Tree Gifts."
   ],
   "obtainable_directly": true,
+  "rate": 108,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -261,6 +268,7 @@
    "Place Hunting Traps in Backwater Bayou. (Underwater)."
   ],
   "obtainable_directly": true,
+  "rate": 5,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -295,6 +303,7 @@
    "Charm Lapis Zombie."
   ],
   "obtainable_directly": true,
+  "rate": 804,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -328,6 +337,7 @@
    "Hunted in the Moonglade Marsh."
   ],
   "obtainable_directly": true,
+  "rate": 168,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -364,6 +374,7 @@
    "Catch with a Fishing Net."
   ],
   "obtainable_directly": true,
+  "rate": 1100,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -397,6 +408,7 @@
    "Place Hunting Traps in Wyrmgrove Tomb."
   ],
   "obtainable_directly": true,
+  "rate": 696,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -432,6 +444,7 @@
    "Charm Fly."
   ],
   "obtainable_directly": true,
+  "rate": 48.6,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -464,6 +477,7 @@
    "Charm Bogged."
   ],
   "obtainable_directly": true,
+  "rate": 90.6,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -498,6 +512,7 @@
    "Charm Voracious Spider."
   ],
   "obtainable_directly": true,
+  "rate": 660,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -529,6 +544,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Shulker Family with Common or higher."
   ],
@@ -564,6 +580,7 @@
    "Catch with Lasso."
   ],
   "obtainable_directly": true,
+  "rate": 270,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -595,6 +612,7 @@
    "Charm Super Tank Zombie, Crypt Tank Zombie, Master Crypt Tank Zombie, or Master Super Tank Zombie."
   ],
   "obtainable_directly": true,
+  "rate": 4,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -629,6 +647,7 @@
    "Purchased in Agatha's Shop."
   ],
   "obtainable_directly": true,
+  "rate": 15,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -666,6 +685,7 @@
    "Place Hunting Traps in Murkwater Shallows. (Underwater)."
   ],
   "obtainable_directly": true,
+  "rate": 114,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -698,6 +718,7 @@
    "Charm Zealot."
   ],
   "obtainable_directly": true,
+  "rate": 660,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -731,6 +752,7 @@
    "Purchased in Chocolate Shop."
   ],
   "obtainable_directly": true,
+  "rate": 0.096774,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -767,6 +789,7 @@
    "Catch with Lasso."
   ],
   "obtainable_directly": true,
+  "rate": 120,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -801,6 +824,7 @@
    "Charm Stalwart Harpy, Exalted Harpy, Venerable Harpy, or Empyrean Harpy."
   ],
   "obtainable_directly": true,
+  "rate": 38.4,
   "fusion_rules": [
    "Fusing Bird Family with Combat Category."
   ],
@@ -835,6 +859,7 @@
    "Floor Drop in Moonglade Marsh."
   ],
   "obtainable_directly": true,
+  "rate": 20,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -869,6 +894,7 @@
    "Hunted in Lotus Atoll."
   ],
   "obtainable_directly": true,
+  "rate": 1000,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -901,6 +927,7 @@
    "Charm Golden Ghoul."
   ],
   "obtainable_directly": true,
+  "rate": 540,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -936,6 +963,7 @@
    "Charm Locust."
   ],
   "obtainable_directly": true,
+  "rate": 48.6,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -971,6 +999,7 @@
    "Caught by Fishing in Tomb Floodway."
   ],
   "obtainable_directly": true,
+  "rate": 540,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -1004,6 +1033,7 @@
    "Obtained from Kuudra."
   ],
   "obtainable_directly": true,
+  "rate": 750,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -1038,6 +1068,7 @@
    "Lather Honeycomb on Mangrove Trees."
   ],
   "obtainable_directly": true,
+  "rate": 5.4,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -1072,6 +1103,7 @@
    "Charm Inkling."
   ],
   "obtainable_directly": true,
+  "rate": 293.25,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -1104,6 +1136,7 @@
    "Charm Yog."
   ],
   "obtainable_directly": true,
+  "rate": 300,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -1135,6 +1168,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Bird Family with Common or higher."
   ],
@@ -1169,6 +1203,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Axolotl Family with Water Category."
   ],
@@ -1205,6 +1240,7 @@
    "Charm Miner Zombie."
   ],
   "obtainable_directly": true,
+  "rate": 768,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -1239,6 +1275,7 @@
    "Floor Drop in Cavern Biome of the Critter Safari."
   ],
   "obtainable_directly": true,
+  "rate": 312,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -1272,6 +1309,7 @@
    "Catch a Tepid with a Critter Capsule in the Icy Biome of the Critter Safari."
   ],
   "obtainable_directly": true,
+  "rate": 165,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -1304,6 +1342,7 @@
    "Charm Empyrean Cretan Bull, Exalted Cretan Bull, Stalwart Cretan Bull, Blessed Cretan Bull, or Venerable Cretan Bull."
   ],
   "obtainable_directly": true,
+  "rate": 36.707,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -1338,6 +1377,7 @@
    "Place Hunting Traps in Ant's Cave."
   ],
   "obtainable_directly": true,
+  "rate": 47.03,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -1372,6 +1412,7 @@
    "Catch a Cavernfish with a Critter Capsule in the Cavern Biome of the Critter Safari."
   ],
   "obtainable_directly": true,
+  "rate": 140,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -1406,6 +1447,7 @@
    "Floor Drop in Icy Biome of the Critter Safari."
   ],
   "obtainable_directly": true,
+  "rate": 97.5,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -1439,6 +1481,7 @@
    "Hunted in the Torrhus Canyon."
   ],
   "obtainable_directly": true,
+  "rate": 168,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -1471,6 +1514,7 @@
    "Place Hunting Traps in Spring Shallows. (Underwater)."
   ],
   "obtainable_directly": true,
+  "rate": 600,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -1503,6 +1547,7 @@
    "Lather Honeycomb on Fig Trees."
   ],
   "obtainable_directly": true,
+  "rate": 5.4,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -1537,6 +1582,7 @@
    "Floor Drop in Cavern Biome of the Critter Safari."
   ],
   "obtainable_directly": true,
+  "rate": 80,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -1569,6 +1615,7 @@
    "Place Hunting Traps in Spring Shallows. (Underwater)."
   ],
   "obtainable_directly": true,
+  "rate": 345,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -1600,6 +1647,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Bunbun Shard with Crime Family or Cocoaleech Shard."
   ],
@@ -1634,6 +1682,7 @@
    "Floor Drop in the Forest Biome of the Critter Safari."
   ],
   "obtainable_directly": true,
+  "rate": 192,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -1666,6 +1715,7 @@
    "Found in Helix Tree Gifts."
   ],
   "obtainable_directly": true,
+  "rate": 120,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -1698,6 +1748,7 @@
    "Found in Helix Tree Gifts."
   ],
   "obtainable_directly": true,
+  "rate": 120,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -1732,6 +1783,7 @@
    "Place Hunting Traps in Spring Path. (Underwater)."
   ],
   "obtainable_directly": true,
+  "rate": 800,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -1765,6 +1817,7 @@
    "Catch with Lasso."
   ],
   "obtainable_directly": true,
+  "rate": 26,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -1797,6 +1850,7 @@
    "Place Hunting Traps in Torrhus Canyon. (On Land)."
   ],
   "obtainable_directly": true,
+  "rate": 288,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -1831,6 +1885,7 @@
    "Found in Honeyhives."
   ],
   "obtainable_directly": true,
+  "rate": 9.5,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -1865,6 +1920,7 @@
    "Lather Honeycomb on Helix Trees."
   ],
   "obtainable_directly": true,
+  "rate": 7.2,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -1896,6 +1952,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Forest Category and Uncommon with Rare or higher."
   ],
@@ -1929,6 +1986,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Water Category and Uncommon with Rare or higher."
   ],
@@ -1962,6 +2020,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Combat Category and Uncommon with Rare or higher."
   ],
@@ -1997,6 +2056,7 @@
    "Unlocked from Fig Collection VII."
   ],
   "obtainable_directly": true,
+  "rate": 3,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -2026,6 +2086,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Golden Ghoul Shard with Water Category."
   ],
@@ -2059,6 +2120,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Cave Dweller Family with Combat Category."
   ],
@@ -2092,6 +2154,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Shulker Family with Cave Dweller Family."
   ],
@@ -2126,6 +2189,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Newt Shard with Water Category."
   ],
@@ -2160,6 +2224,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Shulker Family with Reptile Family."
   ],
@@ -2196,6 +2261,7 @@
    "Charm Field Mouse. (Guaranteed Drop)"
   ],
   "obtainable_directly": true,
+  "rate": 1.5,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -2203,8 +2269,8 @@
   ],
   "fusion_examples": [
    "Phanpyre (Common, Forest) + Sparrow (Uncommon, Forest)",
-   "Cod (Common, Water) + Sparrow (Uncommon, Forest)",
-   "Phanflare (Common, Forest) + Sparrow (Uncommon, Forest)"
+   "Phanflare (Common, Forest) + Sparrow (Uncommon, Forest)",
+   "Fly (Common, Forest) + Sparrow (Uncommon, Forest)"
   ]
  },
  "SHARD_MOSSYBIT": {
@@ -2231,6 +2297,7 @@
    "Hunted in Murkwater Loch."
   ],
   "obtainable_directly": true,
+  "rate": 180,
   "fusion_rules": [
    "Fusing Tadgang Shard with Forest Category."
   ],
@@ -2265,6 +2332,7 @@
    "Charm Rain Slime or Toxic Rain Slime."
   ],
   "obtainable_directly": true,
+  "rate": 672,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -2301,6 +2369,7 @@
    "Place Hunting Traps in Murkwater Shallows. (Underwater)."
   ],
   "obtainable_directly": true,
+  "rate": 345,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -2309,7 +2378,7 @@
   "fusion_examples": [
    "Phanpyre (Common, Forest) + Mossybit (Uncommon, Water)",
    "Cod (Common, Water) + Mossybit (Uncommon, Water)",
-   "Howling Spirit (Common, Combat) + Mossybit (Uncommon, Water)"
+   "Phanflare (Common, Forest) + Mossybit (Uncommon, Water)"
   ]
  },
  "SHARD_SEER": {
@@ -2333,6 +2402,7 @@
    "Charm Seer."
   ],
   "obtainable_directly": true,
+  "rate": 684,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -2366,6 +2436,7 @@
    "Purchased in Agatha's Shop."
   ],
   "obtainable_directly": true,
+  "rate": 15,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -2396,6 +2467,7 @@
    "Charm Sea Witch."
   ],
   "obtainable_directly": true,
+  "rate": 7.8192,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -2428,6 +2500,7 @@
    "Charm Obsidian Defender."
   ],
   "obtainable_directly": true,
+  "rate": 732,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -2465,6 +2538,7 @@
    "Charm Cricket."
   ],
   "obtainable_directly": true,
+  "rate": 48.6,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -2499,6 +2573,7 @@
    "Catch with a Fishing Net."
   ],
   "obtainable_directly": true,
+  "rate": 1050,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -2533,6 +2608,7 @@
    "Purchased from Kiara's Shop."
   ],
   "obtainable_directly": true,
+  "rate": 0.46,
   "fusion_rules": [
    "Fusing Cuboa Shard with Combat Category."
   ],
@@ -2569,6 +2645,7 @@
    "Charm Praying Mantis."
   ],
   "obtainable_directly": true,
+  "rate": 48.6,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -2604,6 +2681,7 @@
    "Hunted in Lotus Atoll."
   ],
   "obtainable_directly": true,
+  "rate": 180,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -2635,6 +2713,7 @@
    "Charm Zombie Knight, Zombie Soldier, Zombie Commander, or Zombie Lord."
   ],
   "obtainable_directly": true,
+  "rate": 4,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -2669,6 +2748,7 @@
    "Obtained from Pandas in the Moonglade Marsh."
   ],
   "obtainable_directly": true,
+  "rate": 132,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -2704,6 +2784,7 @@
    "Place Hunting Traps in Dwarven Mines. (Underwater)."
   ],
   "obtainable_directly": true,
+  "rate": 50,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -2712,7 +2793,7 @@
   "fusion_examples": [
    "Phanpyre (Common, Forest) + Lotum (Uncommon, Water)",
    "Cod (Common, Water) + Lotum (Uncommon, Water)",
-   "Howling Spirit (Common, Combat) + Lotum (Uncommon, Water)"
+   "Phanflare (Common, Forest) + Lotum (Uncommon, Water)"
   ]
  },
  "SHARD_SYCOPHANT": {
@@ -2736,6 +2817,7 @@
    "Charm Revenant Sycophant."
   ],
   "obtainable_directly": true,
+  "rate": 186,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -2770,6 +2852,7 @@
    "Unlocked from Mangrove Collection VII."
   ],
   "obtainable_directly": true,
+  "rate": 3,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -2804,6 +2887,7 @@
    "Place Hunting Traps in Murkwater Shallows. (Underwater)."
   ],
   "obtainable_directly": true,
+  "rate": 34.8,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -2812,7 +2896,7 @@
   "fusion_examples": [
    "Phanpyre (Common, Forest) + Treasure Hoarder (Uncommon, Water)",
    "Cod (Common, Water) + Treasure Hoarder (Uncommon, Water)",
-   "Howling Spirit (Common, Combat) + Treasure Hoarder (Uncommon, Water)"
+   "Phanflare (Common, Forest) + Treasure Hoarder (Uncommon, Water)"
   ]
  },
  "SHARD_SOUL_OF_THE_ALPHA": {
@@ -2837,6 +2921,7 @@
    "Place Hunting Traps in Howling Cave."
   ],
   "obtainable_directly": true,
+  "rate": 480,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -2871,6 +2956,7 @@
    "Obtained from Pandas in the Moonglade Marsh."
   ],
   "obtainable_directly": true,
+  "rate": 132,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -2905,6 +2991,7 @@
    "Place Hunting Traps in Crimson Isle. (Under lava)."
   ],
   "obtainable_directly": true,
+  "rate": 288,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -2939,6 +3026,7 @@
    "Charm Flaming Spider."
   ],
   "obtainable_directly": true,
+  "rate": 570,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -2970,6 +3058,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Bird Family with Uncommon or higher."
   ],
@@ -3004,6 +3093,7 @@
    "Charm Zealot Bruiser."
   ],
   "obtainable_directly": true,
+  "rate": 564,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -3039,6 +3129,7 @@
    "Place Hunting Traps in Stride-Ember Fissure."
   ],
   "obtainable_directly": true,
+  "rate": 600,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -3071,6 +3162,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Frog Family with Combat Category."
   ],
@@ -3108,6 +3200,7 @@
    "Charm Earthworm."
   ],
   "obtainable_directly": true,
+  "rate": 48.6,
   "fusion_rules": [
    "Fusing Bug Family with Mining Attribute Category."
   ],
@@ -3141,6 +3234,7 @@
    "Catch with a Fishing Net."
   ],
   "obtainable_directly": true,
+  "rate": 76,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -3175,6 +3269,7 @@
    "Floor Drop in Icy Biome of the Critter Safari."
   ],
   "obtainable_directly": true,
+  "rate": 72,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -3210,6 +3305,7 @@
    "Floor Drop in the Forest Biome of the Critter Safari."
   ],
   "obtainable_directly": true,
+  "rate": 67.5,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -3244,6 +3340,7 @@
    "Place Hunting Traps in Backwater Bayou. (Underwater)."
   ],
   "obtainable_directly": true,
+  "rate": 2.4,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -3277,6 +3374,7 @@
    "Catch a Areita with a Critter Capsule in the Haunted Biome of the Critter Safari."
   ],
   "obtainable_directly": true,
+  "rate": 120,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -3310,6 +3408,7 @@
    "Catch a Bluebird with a Critter Capsule in the Forest Biome of the Critter Safari."
   ],
   "obtainable_directly": true,
+  "rate": 100,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -3341,6 +3440,7 @@
    "Purchased in Sanger's Shop."
   ],
   "obtainable_directly": true,
+  "rate": 0.41666666667,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -3374,6 +3474,7 @@
    "Catch a Duplico with a Critter Capsule in the Haunted Biome of the Critter Safari."
   ],
   "obtainable_directly": true,
+  "rate": 37.5,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -3409,6 +3510,7 @@
    "Floor Drop in Haunted Biome of the Critter Safari."
   ],
   "obtainable_directly": true,
+  "rate": 112.5,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -3446,6 +3548,7 @@
    "Place Hunting Traps in Spring Shallows. (Underwater)."
   ],
   "obtainable_directly": true,
+  "rate": 225,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -3479,6 +3582,7 @@
    "Catch a Gazer with a Critter Capsule in the Haunted Biome of the Critter Safari."
   ],
   "obtainable_directly": true,
+  "rate": 80,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -3513,6 +3617,7 @@
    "Floor Drop in the Forest Biome of the Critter Safari."
   ],
   "obtainable_directly": true,
+  "rate": 42,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -3546,6 +3651,7 @@
    "Catch a Shuddersquid with a Critter Capsule in the Icy Biome of the Critter Safari."
   ],
   "obtainable_directly": true,
+  "rate": 96,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -3580,6 +3686,7 @@
    "Floor Drop in Haunted Biome of the Critter Safari."
   ],
   "obtainable_directly": true,
+  "rate": 100,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -3618,6 +3725,7 @@
    "Place Hunting Traps in Torrhus Springs. (On Land)."
   ],
   "obtainable_directly": true,
+  "rate": 120,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -3649,6 +3757,7 @@
    "Unlocked from Honeycomb Collection IV."
   ],
   "obtainable_directly": true,
+  "rate": 3,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -3681,6 +3790,7 @@
    "Catch a Driftling with a Critter Capsule in the Cavern Biome of the Critter Safari."
   ],
   "obtainable_directly": true,
+  "rate": 70,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -3717,6 +3827,7 @@
    "Hunted in Lotus Atoll."
   ],
   "obtainable_directly": true,
+  "rate": 271.6,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -3749,6 +3860,7 @@
    "Charm Stalwart Minos Hunter, Venerable Minos Hunter, Blessed Minos Hunter, Empyrean Minos Hunter, Exalted Minos Hunter, or Minos Hunter."
   ],
   "obtainable_directly": true,
+  "rate": 64.0125,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -3780,6 +3892,7 @@
    "Catch a Woodchucker with a Critter Capsule in the Forest Biome of the Critter Safari."
   ],
   "obtainable_directly": true,
+  "rate": 60,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -3814,6 +3927,7 @@
    "Place Hunting Traps in Spring Shallows. (Underwater)."
   ],
   "obtainable_directly": true,
+  "rate": 800,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -3847,6 +3961,7 @@
    "Lather Honeycomb on Helix Trees."
   ],
   "obtainable_directly": true,
+  "rate": 5.6,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -3878,6 +3993,7 @@
    "Catch a Bloodbat with a Critter Capsule in the Haunted Biome of the Critter Safari."
   ],
   "obtainable_directly": true,
+  "rate": 45,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -3913,6 +4029,7 @@
    "Place Hunting Traps in Torrhus Springs. (On Land)."
   ],
   "obtainable_directly": true,
+  "rate": 180,
   "fusion_rules": [
    "Fusing Tadgang Shard with Combat Category."
   ],
@@ -3951,6 +4068,7 @@
    "Lather Honeycomb on Mangrove Trees."
   ],
   "obtainable_directly": true,
+  "rate": 4.2,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -3986,6 +4104,7 @@
    "Place Hunting Traps in Spring Depths. (Underwater)."
   ],
   "obtainable_directly": true,
+  "rate": 800,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -3994,7 +4113,7 @@
   "fusion_examples": [
    "Phanpyre (Common, Forest) + Dustybit (Uncommon, Water)",
    "Cod (Common, Water) + Dustybit (Uncommon, Water)",
-   "Howling Spirit (Common, Combat) + Dustybit (Uncommon, Water)"
+   "Phanflare (Common, Forest) + Dustybit (Uncommon, Water)"
   ]
  },
  "SHARD_CHEEKY_TIKI": {
@@ -4019,6 +4138,7 @@
    "Catch with Pocket Black Hole."
   ],
   "obtainable_directly": true,
+  "rate": 24,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -4052,6 +4172,7 @@
    "Purchased in Sanger's Shop."
   ],
   "obtainable_directly": true,
+  "rate": 0.41666666667,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -4084,6 +4205,7 @@
    "Place Hunting Traps in Spring Shallows. (Underwater)."
   ],
   "obtainable_directly": true,
+  "rate": 180,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -4117,6 +4239,7 @@
    "Catch with Pocket Black Hole."
   ],
   "obtainable_directly": true,
+  "rate": 24,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -4150,6 +4273,7 @@
    "Purchased from Brynmor's Shop while Mayor Cole's Mining Fiesta perk is active."
   ],
   "obtainable_directly": true,
+  "rate": 60,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -4183,6 +4307,7 @@
    "Catch with Pocket Black Hole."
   ],
   "obtainable_directly": true,
+  "rate": 24,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -4216,6 +4341,7 @@
    "Purchased in Miria's Shop."
   ],
   "obtainable_directly": true,
+  "rate": 15,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -4248,6 +4374,7 @@
    "Lather Honeycomb on Fig Trees."
   ],
   "obtainable_directly": true,
+  "rate": 4.2,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -4282,6 +4409,7 @@
    "Place Hunting Traps in Ant's Cave."
   ],
   "obtainable_directly": true,
+  "rate": 24,
   "fusion_rules": [
    "Fusing Ant Shard with Queen Bee Shard."
   ],
@@ -4317,6 +4445,7 @@
    "Unlocked from Helix Collection VII."
   ],
   "obtainable_directly": true,
+  "rate": 3,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -4348,6 +4477,7 @@
    "Unlocked from Ruby Veilshroom Collection IV."
   ],
   "obtainable_directly": true,
+  "rate": 3,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -4382,6 +4512,7 @@
    "Floor Drop in Torrhus Canyon."
   ],
   "obtainable_directly": true,
+  "rate": 20,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -4414,6 +4545,7 @@
    "Charm Rat."
   ],
   "obtainable_directly": true,
+  "rate": 306,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -4448,6 +4580,7 @@
    "Charm Slug."
   ],
   "obtainable_directly": true,
+  "rate": 48.6,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -4482,6 +4615,7 @@
    "Charm Mite."
   ],
   "obtainable_directly": true,
+  "rate": 48.6,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -4517,6 +4651,7 @@
    "Charm Moth."
   ],
   "obtainable_directly": true,
+  "rate": 48.6,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -4552,6 +4687,7 @@
    "Charm Mosquito."
   ],
   "obtainable_directly": true,
+  "rate": 48.6,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -4585,6 +4721,7 @@
    "Purchased in Chocolate Shop."
   ],
   "obtainable_directly": true,
+  "rate": 0.072580645,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -4614,6 +4751,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Forest Category and Rare with Epic or higher."
   ],
@@ -4647,6 +4785,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Water Category and Rare with Epic or higher."
   ],
@@ -4680,6 +4819,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Combat Category and Rare with Epic or higher."
   ],
@@ -4713,6 +4853,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Panda Family with Uncommon or higher."
   ],
@@ -4747,6 +4888,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Frog Family with Forest Category and Uncommon or higher."
   ],
@@ -4781,15 +4923,16 @@
    "Charm Glacite Walker."
   ],
   "obtainable_directly": true,
+  "rate": 980,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
    ""
   ],
   "fusion_examples": [
-   "Phanpyre (Common, Forest) + Bolt (Rare, Combat)",
    "Cod (Common, Water) + Bolt (Rare, Combat)",
-   "Howling Spirit (Common, Combat) + Bolt (Rare, Combat)"
+   "Howling Spirit (Common, Combat) + Bolt (Rare, Combat)",
+   "Dumpster Diver (Common, Water) + Bolt (Rare, Combat)"
   ],
   "icon": "icons/packed_ice.png",
   "icon_kind": "block"
@@ -4816,6 +4959,7 @@
    "Obtained by Tuning the Moonglade Beacon."
   ],
   "obtainable_directly": true,
+  "rate": null,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -4848,6 +4992,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Lizard Family with Water Category and Uncommon or higher."
   ],
@@ -4882,6 +5027,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Viper Shard with Combat Category and Uncommon or higher."
   ],
@@ -4918,6 +5064,7 @@
    "Floor Drop in Moonglade Marsh."
   ],
   "obtainable_directly": true,
+  "rate": 450,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -4953,6 +5100,7 @@
    "Caught by Fishing in Moonglade Marsh."
   ],
   "obtainable_directly": true,
+  "rate": 80,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -4960,8 +5108,8 @@
   ],
   "fusion_examples": [
    "Invisibug (Rare, Forest) + Chameleon (Legendary, Forest)",
-   "Phanpyre (Common, Forest) + Cascade (Rare, Water)",
-   "Phanpyre (Common, Forest) + Toad (Rare, Water)"
+   "Cod (Common, Water) + Cascade (Rare, Water)",
+   "Cod (Common, Water) + Toad (Rare, Water)"
   ]
  },
  "SHARD_HIDEONGEON": {
@@ -4984,6 +5132,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Shulker Family with Wither Shard."
   ],
@@ -5017,6 +5166,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Lapis Zombie Shard with Rare or higher."
   ],
@@ -5054,6 +5204,7 @@
    "Charm Beetle."
   ],
   "obtainable_directly": true,
+  "rate": 48.6,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -5089,15 +5240,16 @@
    "Place Hunting Traps in Drowned Reliquary."
   ],
   "obtainable_directly": true,
+  "rate": 480,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
    ""
   ],
   "fusion_examples": [
-   "Phanpyre (Common, Forest) + Glacite Walker (Rare, Combat)",
    "Cod (Common, Water) + Glacite Walker (Rare, Combat)",
-   "Howling Spirit (Common, Combat) + Glacite Walker (Rare, Combat)"
+   "Howling Spirit (Common, Combat) + Glacite Walker (Rare, Combat)",
+   "Dumpster Diver (Common, Water) + Glacite Walker (Rare, Combat)"
   ]
  },
  "SHARD_VULTURE": {
@@ -5122,6 +5274,7 @@
    "Purchased in Miria's Shop."
   ],
   "obtainable_directly": true,
+  "rate": 5.4,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -5153,15 +5306,16 @@
    "Charm Star Sentry."
   ],
   "obtainable_directly": true,
+  "rate": 450,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
    ""
   ],
   "fusion_examples": [
-   "Phanpyre (Common, Forest) + Drowned (Rare, Combat)",
    "Cod (Common, Water) + Drowned (Rare, Combat)",
-   "Howling Spirit (Common, Combat) + Drowned (Rare, Combat)"
+   "Howling Spirit (Common, Combat) + Drowned (Rare, Combat)",
+   "Dumpster Diver (Common, Water) + Drowned (Rare, Combat)"
   ]
  },
  "SHARD_HIDEONDRA": {
@@ -5184,6 +5338,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Shulker Family with Demon Family."
   ],
@@ -5220,15 +5375,16 @@
    "Caught by Fishing in Dwarven Mines."
   ],
   "obtainable_directly": true,
+  "rate": 72,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
    ""
   ],
   "fusion_examples": [
-   "Phanpyre (Common, Forest) + Piranha (Rare, Water)",
    "Cod (Common, Water) + Piranha (Rare, Water)",
-   "Howling Spirit (Common, Combat) + Piranha (Rare, Water)"
+   "Howling Spirit (Common, Combat) + Piranha (Rare, Water)",
+   "Dumpster Diver (Common, Water) + Piranha (Rare, Water)"
   ]
  },
  "SHARD_ARACHNE": {
@@ -5254,15 +5410,16 @@
    "Obtained from Arachne."
   ],
   "obtainable_directly": true,
+  "rate": null,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
    ""
   ],
   "fusion_examples": [
-   "Phanpyre (Common, Forest) + Star Sentry (Rare, Combat)",
    "Cod (Common, Water) + Star Sentry (Rare, Combat)",
-   "Howling Spirit (Common, Combat) + Star Sentry (Rare, Combat)"
+   "Howling Spirit (Common, Combat) + Star Sentry (Rare, Combat)",
+   "Dumpster Diver (Common, Water) + Star Sentry (Rare, Combat)"
   ]
  },
  "SHARD_BITBUG": {
@@ -5287,6 +5444,7 @@
    "Purchased in the Bits Shop."
   ],
   "obtainable_directly": true,
+  "rate": 6,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -5314,15 +5472,16 @@
    "Charm Lava Leech."
   ],
   "obtainable_directly": true,
+  "rate": 6.1968,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
    ""
   ],
   "fusion_examples": [
-   "Phanpyre (Common, Forest) + Abyssal Lanternfish (Rare, Water)",
    "Cod (Common, Water) + Abyssal Lanternfish (Rare, Water)",
-   "Howling Spirit (Common, Combat) + Abyssal Lanternfish (Rare, Water)"
+   "Howling Spirit (Common, Combat) + Abyssal Lanternfish (Rare, Water)",
+   "Dumpster Diver (Common, Water) + Abyssal Lanternfish (Rare, Water)"
   ]
  },
  "SHARD_REVENANT": {
@@ -5345,15 +5504,16 @@
    "Dropped by Revenant Horror."
   ],
   "obtainable_directly": true,
+  "rate": 5,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
    ""
   ],
   "fusion_examples": [
-   "Phanpyre (Common, Forest) + Arachne (Rare, Combat)",
    "Cod (Common, Water) + Arachne (Rare, Combat)",
-   "Howling Spirit (Common, Combat) + Arachne (Rare, Combat)"
+   "Howling Spirit (Common, Combat) + Arachne (Rare, Combat)",
+   "Dumpster Diver (Common, Water) + Arachne (Rare, Combat)"
   ]
  },
  "SHARD_FOLF": {
@@ -5374,6 +5534,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Soul of the Alpha Shard with Epic or higher."
   ],
@@ -5382,9 +5543,9 @@
    "Epic+"
   ],
   "fusion_examples": [
-   "Soul of the Alpha (Uncommon, Combat) + Alligator (Epic, Combat) = 2x",
-   "Soul of the Alpha (Uncommon, Combat) + Abyssal Miner (Epic, Water) = 2x",
-   "Soul of the Alpha (Uncommon, Combat) + Special Zealot (Epic, Combat) = 2x"
+   "Cod (Common, Water) + Revenant (Rare, Combat)",
+   "Howling Spirit (Common, Combat) + Revenant (Rare, Combat)",
+   "Dumpster Diver (Common, Water) + Revenant (Rare, Combat)"
   ]
  },
  "SHARD_SILENTDEPTH": {
@@ -5410,15 +5571,16 @@
    "Caught by Fishing in Crystal Hollows."
   ],
   "obtainable_directly": true,
+  "rate": 72,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
    ""
   ],
   "fusion_examples": [
-   "Phanpyre (Common, Forest) + Lava Leech (Rare, Water)",
    "Cod (Common, Water) + Lava Leech (Rare, Water)",
-   "Howling Spirit (Common, Combat) + Lava Leech (Rare, Water)"
+   "Howling Spirit (Common, Combat) + Lava Leech (Rare, Water)",
+   "Dumpster Diver (Common, Water) + Lava Leech (Rare, Water)"
   ]
  },
  "SHARD_SKELETOR": {
@@ -5441,6 +5603,7 @@
    "Charm Skeletor."
   ],
   "obtainable_directly": true,
+  "rate": 2,
   "fusion_rules": [
    "Fusing Lapis Skeleton Shard with Rare or higher."
   ],
@@ -5449,9 +5612,9 @@
    "Rare+"
   ],
   "fusion_examples": [
-   "Phanpyre (Common, Forest) + Revenant (Rare, Combat)",
-   "Cod (Common, Water) + Revenant (Rare, Combat)",
-   "Howling Spirit (Common, Combat) + Revenant (Rare, Combat)"
+   "Revenant (Rare, Combat) + Chameleon (Legendary, Forest)",
+   "Silentdepth (Rare, Water) + Chameleon (Legendary, Forest)",
+   "Cod (Common, Water) + Folf (Rare, Combat)"
   ]
  },
  "SHARD_THYST": {
@@ -5478,6 +5641,7 @@
    "Place Hunting Traps in Crystal Hollows Jungle."
   ],
   "obtainable_directly": true,
+  "rate": 240,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -5511,15 +5675,16 @@
    "Catch with a Fishing Net."
   ],
   "obtainable_directly": true,
+  "rate": 20,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
    ""
   ],
   "fusion_examples": [
-   "Phanpyre (Common, Forest) + Silentdepth (Rare, Water)",
    "Cod (Common, Water) + Silentdepth (Rare, Water)",
-   "Howling Spirit (Common, Combat) + Silentdepth (Rare, Water)"
+   "Howling Spirit (Common, Combat) + Silentdepth (Rare, Water)",
+   "Dumpster Diver (Common, Water) + Silentdepth (Rare, Water)"
   ]
  },
  "SHARD_QUARTZFANG": {
@@ -5542,6 +5707,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Troglobyte Shard with Cave Dweller Family or Abyssal Lanternfish Shard."
   ],
@@ -5575,6 +5741,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Shulker Family and Rare or higher with Rare or higher."
   ],
@@ -5610,15 +5777,16 @@
    "Place Hunting Traps in Jerry's Workshop. (Underwater)."
   ],
   "obtainable_directly": true,
+  "rate": null,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
    ""
   ],
   "fusion_examples": [
-   "Phanpyre (Common, Forest) + Seashine (Rare, Water)",
    "Cod (Common, Water) + Seashine (Rare, Water)",
-   "Howling Spirit (Common, Combat) + Seashine (Rare, Water)"
+   "Howling Spirit (Common, Combat) + Seashine (Rare, Water)",
+   "Dumpster Diver (Common, Water) + Seashine (Rare, Water)"
   ]
  },
  "SHARD_KADA_KNIGHT": {
@@ -5643,15 +5811,16 @@
    "Obtained from Kuudra."
   ],
   "obtainable_directly": true,
+  "rate": 528,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
    ""
   ],
   "fusion_examples": [
-   "Phanpyre (Common, Forest) + Skeletor (Rare, Combat)",
    "Cod (Common, Water) + Skeletor (Rare, Combat)",
-   "Howling Spirit (Common, Combat) + Skeletor (Rare, Combat)"
+   "Howling Spirit (Common, Combat) + Skeletor (Rare, Combat)",
+   "Dumpster Diver (Common, Water) + Skeletor (Rare, Combat)"
   ]
  },
  "SHARD_HUMMINGBIRD": {
@@ -5676,6 +5845,7 @@
    "Found in Fig and Mangrove Tree Gifts."
   ],
   "obtainable_directly": true,
+  "rate": 3,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -5708,15 +5878,16 @@
    "Charm Carrot King."
   ],
   "obtainable_directly": true,
+  "rate": 46.62,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
    ""
   ],
   "fusion_examples": [
-   "Phanpyre (Common, Forest) + Snowfin (Rare, Water)",
    "Cod (Common, Water) + Snowfin (Rare, Water)",
-   "Howling Spirit (Common, Combat) + Snowfin (Rare, Water)"
+   "Howling Spirit (Common, Combat) + Snowfin (Rare, Water)",
+   "Dumpster Diver (Common, Water) + Snowfin (Rare, Water)"
   ]
  },
  "SHARD_WITHER_SPECTER": {
@@ -5741,15 +5912,16 @@
    "Obtained from Kuudra."
   ],
   "obtainable_directly": true,
+  "rate": 684,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
    ""
   ],
   "fusion_examples": [
-   "Phanpyre (Common, Forest) + Kada Knight (Rare, Combat)",
    "Cod (Common, Water) + Kada Knight (Rare, Combat)",
-   "Howling Spirit (Common, Combat) + Kada Knight (Rare, Combat)"
+   "Howling Spirit (Common, Combat) + Kada Knight (Rare, Combat)",
+   "Dumpster Diver (Common, Water) + Kada Knight (Rare, Combat)"
   ]
  },
  "SHARD_BADGER": {
@@ -5772,6 +5944,7 @@
    "Purchased in Sanger's Shop."
   ],
   "obtainable_directly": true,
+  "rate": 0.25,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -5805,25 +5978,26 @@
    "Obtained from Kuudra."
   ],
   "obtainable_directly": true,
+  "rate": 20,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
    ""
   ],
   "fusion_examples": [
-   "Phanpyre (Common, Forest) + Wither Spectre (Rare, Combat)",
    "Cod (Common, Water) + Wither Spectre (Rare, Combat)",
-   "Howling Spirit (Common, Combat) + Wither Spectre (Rare, Combat)"
+   "Howling Spirit (Common, Combat) + Wither Spectre (Rare, Combat)",
+   "Dumpster Diver (Common, Water) + Wither Spectre (Rare, Combat)"
   ]
  },
  "SHARD_LADYBUG": {
   "shard_id": "R43",
   "name": "Ladybug",
   "api_id": "SHARD_LADYBUG",
-  "attribute": "Visitor Copper",
+  "attribute": "Visitor Brass",
   "attribute_id": "pretty_clothes",
   "attribute_aliases": [],
-  "effect": "Gain 1-10% more Copper from Garden Visitors.",
+  "effect": "Gain 1-10% more Brass from Garden Visitors.",
   "rarity": "Rare",
   "skin": "4fc6fc2af2c411fa698840dc46311ff26e92153ae2f4f6187b765de2323be2c8",
   "skin_source": "item",
@@ -5836,6 +6010,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Earthworm Shard with Invisibug Shard."
   ],
@@ -5872,15 +6047,16 @@
    "Catch with a Fishing Net."
   ],
   "obtainable_directly": true,
+  "rate": 210,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
    ""
   ],
   "fusion_examples": [
-   "Phanpyre (Common, Forest) + Carrot King (Rare, Water)",
    "Cod (Common, Water) + Carrot King (Rare, Water)",
-   "Howling Spirit (Common, Combat) + Carrot King (Rare, Water)"
+   "Howling Spirit (Common, Combat) + Carrot King (Rare, Water)",
+   "Dumpster Diver (Common, Water) + Carrot King (Rare, Water)"
   ]
  },
  "SHARD_CROCODILE": {
@@ -5906,15 +6082,16 @@
    "Purchased from Kiara's Shop."
   ],
   "obtainable_directly": true,
+  "rate": 0.29,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
    ""
   ],
   "fusion_examples": [
-   "Phanpyre (Common, Forest) + Matcho (Rare, Combat)",
    "Cod (Common, Water) + Matcho (Rare, Combat)",
-   "Howling Spirit (Common, Combat) + Matcho (Rare, Combat)"
+   "Howling Spirit (Common, Combat) + Matcho (Rare, Combat)",
+   "Dumpster Diver (Common, Water) + Matcho (Rare, Combat)"
   ]
  },
  "SHARD_WILD_HOG": {
@@ -5935,6 +6112,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Groundhog Shard with Honeyhog Shard."
   ],
@@ -5969,6 +6147,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Frog Family with Forest Category and Rare or higher."
   ],
@@ -6008,6 +6187,7 @@
    "Found in Fig and Mangrove Tree Gifts."
   ],
   "obtainable_directly": true,
+  "rate": 24,
   "fusion_rules": [
    "Fusing Phanpyre and Phanflare Shards with Rare or higher."
   ],
@@ -6042,15 +6222,16 @@
    "Catch with a Fishing Net."
   ],
   "obtainable_directly": true,
+  "rate": 192,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
    ""
   ],
   "fusion_examples": [
-   "Phanpyre (Common, Forest) + Lumisquid (Rare, Water)",
    "Cod (Common, Water) + Lumisquid (Rare, Water)",
-   "Howling Spirit (Common, Combat) + Lumisquid (Rare, Water)"
+   "Howling Spirit (Common, Combat) + Lumisquid (Rare, Water)",
+   "Dumpster Diver (Common, Water) + Lumisquid (Rare, Water)"
   ]
  },
  "SHARD_STALAGMIGHT": {
@@ -6073,6 +6254,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Quartzfang Shard with Cave Dweller Family or Silentdepth Shard."
   ],
@@ -6106,6 +6288,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Cave Dweller Family with Forest Category and Epic or higher."
   ],
@@ -6143,15 +6326,16 @@
    "Caught by Fishing in Moonglade Marsh."
   ],
   "obtainable_directly": true,
+  "rate": 0.29,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
    ""
   ],
   "fusion_examples": [
-   "Phanpyre (Common, Forest) + Joydive (Rare, Water)",
    "Cod (Common, Water) + Joydive (Rare, Water)",
-   "Howling Spirit (Common, Combat) + Joydive (Rare, Water)"
+   "Howling Spirit (Common, Combat) + Joydive (Rare, Water)",
+   "Dumpster Diver (Common, Water) + Joydive (Rare, Water)"
   ]
  },
  "SHARD_KING_COBRA": {
@@ -6175,6 +6359,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Python Shard with Combat Category and Uncommon or higher."
   ],
@@ -6209,6 +6394,7 @@
    "Lather Honeycomb on Fig Trees."
   ],
   "obtainable_directly": true,
+  "rate": 2.4,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -6227,7 +6413,7 @@
   "attribute": "Blazing Fortune",
   "attribute_id": "blazing_fortune",
   "attribute_aliases": [],
-  "effect": "Grants 1-10 Magic Find on Magmatic mobs.",
+  "effect": "Grants 0.5-5 Magic Find on Magmatic mobs.",
   "rarity": "Rare",
   "skin": "b78ef2e4cf2c41a2d14bfde9caff10219f5b1bf5b35a49eb51c6467882cb5f0",
   "skin_source": "item",
@@ -6243,15 +6429,16 @@
    "Place Hunting Traps in Crimson Isle. (Under lava)."
   ],
   "obtainable_directly": true,
+  "rate": 66,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
    ""
   ],
   "fusion_examples": [
-   "Phanpyre (Common, Forest) + Eel (Rare, Water)",
    "Cod (Common, Water) + Eel (Rare, Water)",
-   "Howling Spirit (Common, Combat) + Eel (Rare, Water)"
+   "Howling Spirit (Common, Combat) + Eel (Rare, Water)",
+   "Dumpster Diver (Common, Water) + Eel (Rare, Water)"
   ]
  },
  "SHARD_DRACONIC": {
@@ -6276,15 +6463,16 @@
    "Dropped by Dragons on The End."
   ],
   "obtainable_directly": true,
+  "rate": null,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
    ""
   ],
   "fusion_examples": [
-   "Phanpyre (Common, Forest) + Crocodile (Rare, Combat)",
    "Cod (Common, Water) + Crocodile (Rare, Combat)",
-   "Howling Spirit (Common, Combat) + Crocodile (Rare, Combat)"
+   "Howling Spirit (Common, Combat) + Crocodile (Rare, Combat)",
+   "Dumpster Diver (Common, Water) + Crocodile (Rare, Combat)"
   ]
  },
  "SHARD_FALCON": {
@@ -6294,7 +6482,7 @@
   "attribute": "Battle Experience",
   "attribute_id": "battle_experience",
   "attribute_aliases": [],
-  "effect": "Pets gain 1-10% more EXP from Combat.",
+  "effect": "Grants 1-10 Pet Growth from Combat.",
   "rarity": "Rare",
   "skin": "1563b00f0c03a8e450f2be4a62de83d26df62fd732b1613778c88dc2ef037f8c",
   "skin_source": "item",
@@ -6307,6 +6495,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Bird Family with Rare or higher."
   ],
@@ -6343,15 +6532,16 @@
    "Caught by Fishing in Crimson Isle."
   ],
   "obtainable_directly": true,
+  "rate": 72,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
    ""
   ],
   "fusion_examples": [
-   "Phanpyre (Common, Forest) + Lava Flame (Rare, Water)",
    "Cod (Common, Water) + Lava Flame (Rare, Water)",
-   "Howling Spirit (Common, Combat) + Lava Flame (Rare, Water)"
+   "Howling Spirit (Common, Combat) + Lava Flame (Rare, Water)",
+   "Dumpster Diver (Common, Water) + Lava Flame (Rare, Water)"
   ]
  },
  "SHARD_WITHER": {
@@ -6374,15 +6564,16 @@
    "Obtained from Catacombs Floor VII and Master Catacombs Floor VII."
   ],
   "obtainable_directly": true,
+  "rate": null,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
    ""
   ],
   "fusion_examples": [
-   "Phanpyre (Common, Forest) + Draconic (Rare, Combat)",
    "Cod (Common, Water) + Draconic (Rare, Combat)",
-   "Howling Spirit (Common, Combat) + Draconic (Rare, Combat)"
+   "Howling Spirit (Common, Combat) + Draconic (Rare, Combat)",
+   "Dumpster Diver (Common, Water) + Draconic (Rare, Combat)"
   ]
  },
  "SHARD_GECKO": {
@@ -6408,6 +6599,7 @@
    "Purchased from Kiara's Shop."
   ],
   "obtainable_directly": true,
+  "rate": 0.21,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -6441,6 +6633,7 @@
    "Charm Wiki Tiki. (Guaranteed Drop)"
   ],
   "obtainable_directly": true,
+  "rate": 2,
   "fusion_rules": [
    "Fusing Creation Family and Epic or higher with Shrieky Tiki, Sneaky Tiki, and Cheeky Tiki Shards."
   ],
@@ -6475,15 +6668,16 @@
    "Charm Exalted Minotaur, Venerable Minotaur, or Empyrean Minotaur."
   ],
   "obtainable_directly": true,
+  "rate": 18.354,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
    ""
   ],
   "fusion_examples": [
-   "Phanpyre (Common, Forest) + Wither (Rare, Combat)",
    "Cod (Common, Water) + Wither (Rare, Combat)",
-   "Howling Spirit (Common, Combat) + Wither (Rare, Combat)"
+   "Howling Spirit (Common, Combat) + Wither (Rare, Combat)",
+   "Dumpster Diver (Common, Water) + Wither (Rare, Combat)"
   ]
  },
  "SHARD_HIVETHIEF": {
@@ -6507,6 +6701,7 @@
    "Lather Honeycomb on Helix Trees."
   ],
   "obtainable_directly": true,
+  "rate": 3.2,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -6539,6 +6734,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Trash Lover Family with Bug Family and Uncommon or higher."
   ],
@@ -6572,6 +6768,7 @@
    "Catch a Snoozle with a Critter Capsule in the Cavern Biome of the Critter Safari."
   ],
   "obtainable_directly": true,
+  "rate": 12,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -6605,6 +6802,7 @@
    "Catch a Parakeet with a Critter Capsule in the Forest Biome of the Critter Safari."
   ],
   "obtainable_directly": true,
+  "rate": 60,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -6636,15 +6834,16 @@
    "Charm Thunder. (Guaranteed Drop)"
   ],
   "obtainable_directly": true,
+  "rate": 10.32,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
    ""
   ],
   "fusion_examples": [
-   "Phanpyre (Common, Forest) + Inferno Koi (Rare, Water)",
-   "Phanpyre (Common, Forest) + Wiki Tiki (Rare, Water)",
-   "Cod (Common, Water) + Inferno Koi (Rare, Water)"
+   "Cod (Common, Water) + Inferno Koi (Rare, Water)",
+   "Cod (Common, Water) + Wiki Tiki (Rare, Water)",
+   "Howling Spirit (Common, Combat) + Inferno Koi (Rare, Water)"
   ]
  },
  "SHARD_ROCKMITE": {
@@ -6670,6 +6869,7 @@
    "Catch a Rockmite with a Critter Capsule in the Cavern Biome of the Critter Safari."
   ],
   "obtainable_directly": true,
+  "rate": 18,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -6699,6 +6899,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Queen Ant Shard with King Cobra Shard."
   ],
@@ -6734,6 +6935,7 @@
    "Catch a Scrappy with a Critter Capsule in the Cavern Biome of the Critter Safari."
   ],
   "obtainable_directly": true,
+  "rate": 36,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -6766,6 +6968,7 @@
    "Play Hide and Seek with Hideyho in the Haunted Biome of the Critter Safari."
   ],
   "obtainable_directly": true,
+  "rate": 12,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -6798,6 +7001,7 @@
    "Catch a Mantis Shrimp with a Critter Capsule in the Icy Biome of the Critter Safari."
   ],
   "obtainable_directly": true,
+  "rate": 96,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -6831,6 +7035,7 @@
    "Catch a Chuckwalla with a Critter Capsule in the Cavern Biome of the Critter Safari."
   ],
   "obtainable_directly": true,
+  "rate": 45,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -6864,6 +7069,7 @@
    "Catch a Hideonfloor with a Critter Capsule in the Forest Biome of the Critter Safari."
   ],
   "obtainable_directly": true,
+  "rate": 24,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -6897,6 +7103,7 @@
    "Catch a Gimmiegold with a Critter Capsule in the Haunted Biome of the Critter Safari."
   ],
   "obtainable_directly": true,
+  "rate": 52.5,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -6930,6 +7137,7 @@
    "Catch a Billygoat with a Critter Capsule in the Icy Biome of the Critter Safari."
   ],
   "obtainable_directly": true,
+  "rate": 37.5,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -6963,6 +7171,7 @@
    "Catch a Hideonwall with a Critter Capsule in the Haunted Biome of the Critter Safari."
   ],
   "obtainable_directly": true,
+  "rate": 52.5,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -6994,6 +7203,7 @@
    "Catch a Nozzlenose with a Critter Capsule in the Icy Biome of the Critter Safari."
   ],
   "obtainable_directly": true,
+  "rate": 72,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -7012,7 +7222,7 @@
   "attribute": "Refined Luck",
   "attribute_id": "refined_luck",
   "attribute_aliases": [],
-  "effect": "Increases your chance of finding Refined Minerals during Mining Fiestas by 1-10%.",
+  "effect": "Increases your chance of finding Refined Minerals during Mining Fiestas by 1-10%. Effects are doubled if you have a Fiesta Flask active!",
   "rarity": "Rare",
   "skin": "81807fd066600290842afc30f0152ab9d8528312463c6b57c8db6503a9d95397",
   "skin_source": "item",
@@ -7027,15 +7237,16 @@
    "Charm Stoneworm."
   ],
   "obtainable_directly": true,
+  "rate": 3.4224,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
    ""
   ],
   "fusion_examples": [
-   "Phanpyre (Common, Forest) + Minotaur (Rare, Combat)",
-   "Phanpyre (Common, Forest) + Snoozle (Rare, Combat)",
-   "Phanpyre (Common, Forest) + Rockmite (Rare, Combat)"
+   "Cod (Common, Water) + Minotaur (Rare, Combat)",
+   "Cod (Common, Water) + Snoozle (Rare, Combat)",
+   "Cod (Common, Water) + Rockmite (Rare, Combat)"
   ]
  },
  "SHARD_FLUFFLING": {
@@ -7060,6 +7271,7 @@
    "Catch a Fluffling with a Critter Capsule in the Forest Biome of the Critter Safari."
   ],
   "obtainable_directly": true,
+  "rate": 60,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -7095,15 +7307,16 @@
    "Place Hunting Traps in Spring Depths. (Underwater)."
   ],
   "obtainable_directly": true,
+  "rate": 100,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
    ""
   ],
   "fusion_examples": [
-   "Phanpyre (Common, Forest) + Thunder (Rare, Water)",
-   "Phanpyre (Common, Forest) + Mantis Shrimp (Rare, Water)",
-   "Phanpyre (Common, Forest) + Gimmiegold (Rare, Water)"
+   "Cod (Common, Water) + Thunder (Rare, Water)",
+   "Cod (Common, Water) + Mantis Shrimp (Rare, Water)",
+   "Cod (Common, Water) + Gimmiegold (Rare, Water)"
   ]
  },
  "SHARD_ZOMBUDDY": {
@@ -7127,15 +7340,16 @@
    "Charm Zombuddy."
   ],
   "obtainable_directly": true,
+  "rate": 0.15238095,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
    ""
   ],
   "fusion_examples": [
-   "Phanpyre (Common, Forest) + Stoneworm (Rare, Combat)",
    "Cod (Common, Water) + Stoneworm (Rare, Combat)",
-   "Howling Spirit (Common, Combat) + Stoneworm (Rare, Combat)"
+   "Howling Spirit (Common, Combat) + Stoneworm (Rare, Combat)",
+   "Dumpster Diver (Common, Water) + Stoneworm (Rare, Combat)"
   ]
  },
  "SHARD_PUCK": {
@@ -7161,6 +7375,7 @@
    "Found in Helix Tree Gifts."
   ],
   "obtainable_directly": true,
+  "rate": 100,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -7194,6 +7409,7 @@
    "Catch a Troodon with a Critter Capsule in the Icy Biome of the Critter Safari."
   ],
   "obtainable_directly": true,
+  "rate": 30,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -7227,6 +7443,7 @@
    "Purchased in Sanger's Shop."
   ],
   "obtainable_directly": true,
+  "rate": 0.25,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -7258,6 +7475,7 @@
    "Catch with Lasso."
   ],
   "obtainable_directly": true,
+  "rate": 100,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -7292,15 +7510,16 @@
    "Place Hunting Traps in Hotspot Haven. (Underwater)."
   ],
   "obtainable_directly": true,
+  "rate": 100,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
    ""
   ],
   "fusion_examples": [
-   "Phanpyre (Common, Forest) + Stingray (Rare, Water)",
-   "Phanpyre (Common, Forest) + Troodon (Rare, Water)",
-   "Cod (Common, Water) + Stingray (Rare, Water)"
+   "Cod (Common, Water) + Stingray (Rare, Water)",
+   "Cod (Common, Water) + Troodon (Rare, Water)",
+   "Howling Spirit (Common, Combat) + Stingray (Rare, Water)"
   ]
  },
  "SHARD_MURKBAT": {
@@ -7324,6 +7543,7 @@
    "Lather Honeycomb on Mangrove Trees."
   ],
   "obtainable_directly": true,
+  "rate": 3.2,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -7362,15 +7582,16 @@
    "Place Hunting Traps in Torrhus Springs. (On Land)."
   ],
   "obtainable_directly": true,
+  "rate": 24,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
    ""
   ],
   "fusion_examples": [
-   "Phanpyre (Common, Forest) + Giant Water Bug (Rare, Water)",
    "Cod (Common, Water) + Giant Water Bug (Rare, Water)",
-   "Howling Spirit (Common, Combat) + Giant Water Bug (Rare, Water)"
+   "Howling Spirit (Common, Combat) + Giant Water Bug (Rare, Water)",
+   "Dumpster Diver (Common, Water) + Giant Water Bug (Rare, Water)"
   ]
  },
  "SHARD_RABBIT_NEIGHBOR": {
@@ -7395,6 +7616,7 @@
    "Purchased in Chocolate Shop."
   ],
   "obtainable_directly": true,
+  "rate": 0.048387,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -7428,15 +7650,16 @@
    "Place Hunting Traps in Spring Depths. (Underwater)."
   ],
   "obtainable_directly": true,
+  "rate": 60,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
    ""
   ],
   "fusion_examples": [
-   "Phanpyre (Common, Forest) + Goldolot (Rare, Water)",
    "Cod (Common, Water) + Goldolot (Rare, Water)",
-   "Howling Spirit (Common, Combat) + Goldolot (Rare, Water)"
+   "Howling Spirit (Common, Combat) + Goldolot (Rare, Water)",
+   "Dumpster Diver (Common, Water) + Goldolot (Rare, Water)"
   ]
  },
  "SHARD_DRYBARK": {
@@ -7460,6 +7683,7 @@
    "Found in Helix Tree Gifts."
   ],
   "obtainable_directly": true,
+  "rate": 100,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -7491,6 +7715,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Forest Category and Epic with Legendary or higher."
   ],
@@ -7524,6 +7749,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Water Category and Epic with Legendary or higher."
   ],
@@ -7557,6 +7783,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Combat Category and Epic with Legendary or higher."
   ],
@@ -7590,6 +7817,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Panda Family with Rare or higher."
   ],
@@ -7624,6 +7852,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Lizard Family with Water Category and Rare or higher."
   ],
@@ -7661,6 +7890,7 @@
    "Place Hunting Traps in Backwater Bayou. (Underwater)."
   ],
   "obtainable_directly": true,
+  "rate": 5,
   "fusion_rules": [
    "Fusing Crocodile Shard with Combat Category and Rare or higher."
   ],
@@ -7695,6 +7925,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Bullfrog Shard with Forest Category and Rare or higher."
   ],
@@ -7730,6 +7961,7 @@
    "Charm Abyssal Miner. (Guaranteed Drop)"
   ],
   "obtainable_directly": true,
+  "rate": 24.623803,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -7762,6 +7994,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing King Cobra Shard with Combat Category and Rare or higher."
   ],
@@ -7796,6 +8029,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Gecko Shard with Forest Category and Rare or higher."
   ],
@@ -7830,6 +8064,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Eel Shard with Water Category and Rare or higher."
   ],
@@ -7864,6 +8099,7 @@
    "Charm Special Zealot. (Guaranteed Drop)"
   ],
   "obtainable_directly": true,
+  "rate": 27.852217,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -7898,6 +8134,7 @@
    "Charm Lunar Moth."
   ],
   "obtainable_directly": true,
+  "rate": 48.6,
   "fusion_rules": [
    "Fusing Ladybug Shard with Bug Family and Rare or higher."
   ],
@@ -7936,6 +8173,7 @@
    "Obtained from Kuudra."
   ],
   "obtainable_directly": true,
+  "rate": 51,
   "fusion_rules": [
    "Fusing Eel Shard with Moray Eel Shard.",
    "Fusing Moray Eel Shard with Firefox and Firefly Shards."
@@ -7972,6 +8210,7 @@
    "Charm Bal."
   ],
   "obtainable_directly": true,
+  "rate": 1.17,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -8003,6 +8242,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Shulker Family and Rare or higher with Epic or higher."
   ],
@@ -8037,6 +8277,7 @@
    "Charm Water Hydra. (Guaranteed Drop)"
   ],
   "obtainable_directly": true,
+  "rate": 4.8,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -8045,7 +8286,7 @@
   "fusion_examples": [
    "Cod (Common, Water) + Abyssal Miner (Epic, Water)",
    "Cod (Common, Water) + Fire Eel (Epic, Water)",
-   "Howling Spirit (Common, Combat) + Abyssal Miner (Epic, Water)"
+   "Howling Spirit (Common, Combat) + Fire Eel (Epic, Water)"
   ]
  },
  "SHARD_FLARE": {
@@ -8070,6 +8311,7 @@
    "Obtained from Kuudra."
   ],
   "obtainable_directly": true,
+  "rate": 450,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -8101,6 +8343,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Phantom Family with Epic or higher."
   ],
@@ -8135,6 +8378,7 @@
    "Charm The Loch Emperor. (Guaranteed Drop)"
   ],
   "obtainable_directly": true,
+  "rate": 8.22,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -8166,6 +8410,7 @@
    "Charm Prince Bernhard, Prince Christian, Prince Pieter, Prince Nicholas, Prince Alexander, Prince Marius, Prince Valentin, or Prince Friedrich."
   ],
   "obtainable_directly": true,
+  "rate": 0.5,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -8198,6 +8443,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Iguana Shard with Forest Category and Rare or higher."
   ],
@@ -8231,6 +8477,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Crustacean Family and Rare or higher with Treasure Fish Family and Rare or higher."
   ],
@@ -8266,6 +8513,7 @@
    "Charm Mimic."
   ],
   "obtainable_directly": true,
+  "rate": 1,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -8297,6 +8545,7 @@
    "Purchased in Sanger's Shop."
   ],
   "obtainable_directly": true,
+  "rate": 0.125,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -8332,6 +8581,7 @@
    "Catch with a Fishing Net."
   ],
   "obtainable_directly": true,
+  "rate": 120,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -8365,6 +8615,7 @@
    "Obtained from Kuudra."
   ],
   "obtainable_directly": true,
+  "rate": 85,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -8396,6 +8647,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Bird Family with Epic or higher."
   ],
@@ -8430,6 +8682,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Alligator Shard with Combat Category and Rare or higher."
   ],
@@ -8466,6 +8719,7 @@
    "Charm Firefly."
   ],
   "obtainable_directly": true,
+  "rate": 48.6,
   "fusion_rules": [
    "Fusing Praying Mantis Shard with Bezal, Cinderbat, Flare, Lava Flame, Fire Eel, Bal, and Flaming Spider Shards."
   ],
@@ -8501,6 +8755,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Moray Eel Shard with Water Category and Rare or higher."
   ],
@@ -8537,6 +8792,7 @@
    "Charm Ghost."
   ],
   "obtainable_directly": true,
+  "rate": 850,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -8572,6 +8828,7 @@
    "Captured using an Atominizer."
   ],
   "obtainable_directly": true,
+  "rate": 240,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -8604,6 +8861,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Shellwise Shard with Water Category and Rare or higher."
   ],
@@ -8637,6 +8895,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Cave Dweller Family and Rare or higher with Cave Dweller Family and Epic or higher."
   ],
@@ -8673,6 +8932,7 @@
    "Charm Dragonfly."
   ],
   "obtainable_directly": true,
+  "rate": 48.6,
   "fusion_rules": [
    "Fusing Firefly Shard with Dragon Family."
   ],
@@ -8707,6 +8967,7 @@
    "Charm Exalted Sphinx or Empyrean Sphinx. (Guaranteed Drop)"
   ],
   "obtainable_directly": true,
+  "rate": 5.437,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -8739,6 +9000,7 @@
    "Charm Empyrean King Minos. (Guaranteed Drop)"
   ],
   "obtainable_directly": true,
+  "rate": 1.087,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -8771,6 +9033,7 @@
    "Charm Dive Ghast."
   ],
   "obtainable_directly": true,
+  "rate": 80,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -8779,7 +9042,7 @@
   "fusion_examples": [
    "Cod (Common, Water) + XYZ (Epic, Forest)",
    "Cod (Common, Water) + Dragonfly (Epic, Forest)",
-   "Howling Spirit (Common, Combat) + XYZ (Epic, Forest)"
+   "Dumpster Diver (Common, Water) + XYZ (Epic, Forest)"
   ]
  },
  "SHARD_SILKBREEZE": {
@@ -8803,6 +9066,7 @@
    "Place Hunting Traps in Spring Depths. (Underwater)."
   ],
   "obtainable_directly": true,
+  "rate": 17.22,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -8836,6 +9100,7 @@
    "Catch a Gemzie with a Critter Capsule in the Cavern Biome of the Critter Safari."
   ],
   "obtainable_directly": true,
+  "rate": 36,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -8869,6 +9134,7 @@
    "Purchased in Chocolate Shop."
   ],
   "obtainable_directly": true,
+  "rate": 0.0080645,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -8903,6 +9169,7 @@
    "Place Hunting Traps in Spring Depths. (Underwater)."
   ],
   "obtainable_directly": true,
+  "rate": 4.305,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -8936,6 +9203,7 @@
    "Obtained from the Inferno Demonlord III and IV."
   ],
   "obtainable_directly": true,
+  "rate": 96,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -8970,6 +9238,7 @@
    "Unlocked from Honeycomb Collection VII."
   ],
   "obtainable_directly": true,
+  "rate": 0.9975,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -9003,6 +9272,7 @@
    "Obtained from Master Catacombs Floor I."
   ],
   "obtainable_directly": true,
+  "rate": 24,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -9036,6 +9306,7 @@
    "Dropped by Beeheemoth."
   ],
   "obtainable_directly": true,
+  "rate": 6,
   "fusion_rules": [
    "Fusing Queen Bee Shard with Lunar Moth Shard."
   ],
@@ -9069,6 +9340,7 @@
    "Obtained from Master Catacombs Floor II."
   ],
   "obtainable_directly": true,
+  "rate": 24,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -9099,6 +9371,7 @@
    "Obtained from Master Catacombs Floor IV."
   ],
   "obtainable_directly": true,
+  "rate": 17.14,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -9129,6 +9402,7 @@
    "Place Hunting Traps in Spring Path."
   ],
   "obtainable_directly": true,
+  "rate": 144,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -9147,7 +9421,7 @@
   "attribute": "Glossy Fortune",
   "attribute_id": "glossy_fortune",
   "attribute_aliases": [],
-  "effect": "Increases your chance of finding Glossy Gemstones during Mining Fiestas by 1-10%.",
+  "effect": "Increases your chance of finding Glossy Gemstones during Mining Fiestas by 1-10%. Effects are doubled if you have a Fiesta Flask active!",
   "rarity": "Epic",
   "skin": "df03ad96092f3f789902436709cdf69de6b727c121b3c2daef9ffa1ccaed186c",
   "skin_source": "item",
@@ -9163,6 +9437,7 @@
    "Charm Scatha. (Guaranteed Drop)"
   ],
   "obtainable_directly": true,
+  "rate": 34.44,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -9195,6 +9470,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Gimmiegold Shard with Legendary or higher."
   ],
@@ -9231,6 +9507,7 @@
    "Charm Littlefoot. (Guaranteed Drop)"
   ],
   "obtainable_directly": true,
+  "rate": 8,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -9262,6 +9539,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Forest Category and Legendary with Elemental Family and Epic or higher."
   ],
@@ -9295,6 +9573,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Water Category and Legendary with Elemental Family and Epic or higher."
   ],
@@ -9328,6 +9607,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Combat Category and Legendary with Elemental Family and Epic or higher."
   ],
@@ -9363,6 +9643,7 @@
    "Found in Fig and Mangrove Tree Gifts."
   ],
   "obtainable_directly": true,
+  "rate": 1.11,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -9392,6 +9673,7 @@
    "Charm Nessie. (Guaranteed Drop)"
   ],
   "obtainable_directly": true,
+  "rate": 3.57,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -9424,6 +9706,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Caiman Shard with Combat Category and Epic or higher."
   ],
@@ -9458,6 +9741,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Komodo Dragon Shard with Forest Category and Epic or higher."
   ],
@@ -9492,6 +9776,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Leatherback Shard with Water Category and Epic or higher."
   ],
@@ -9525,6 +9810,7 @@
    "Dropped by End Stone Protectors on The End."
   ],
   "obtainable_directly": true,
+  "rate": 0.7,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -9556,6 +9842,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Rabbit Godmother Shard with Combat Category and Legendary or higher."
   ],
@@ -9590,6 +9877,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Sea Serpent Shard with Water Category and Epic or higher."
   ],
@@ -9623,6 +9911,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Lapis Skeleton Shard with Ghost Shard or Legendary or higher."
   ],
@@ -9656,6 +9945,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Dragonfly Shard with Lunar Moth Shard."
   ],
@@ -9691,6 +9981,7 @@
    "Place Hunting Traps in Kelpwoven Tunnels. (Underwater)."
   ],
   "obtainable_directly": true,
+  "rate": 204,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -9724,6 +10015,7 @@
    "Obtained from Kuudra."
   ],
   "obtainable_directly": true,
+  "rate": null,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -9757,6 +10049,7 @@
    "Obtained from Kuudra."
   ],
   "obtainable_directly": true,
+  "rate": 30.84,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -9790,6 +10083,7 @@
    "Obtained from Kuudra."
   ],
   "obtainable_directly": true,
+  "rate": null,
   "fusion_rules": [
    "Fusing Kraken Shard with Kraken Shard."
   ],
@@ -9825,6 +10119,7 @@
    "Obtained from Kuudra."
   ],
   "obtainable_directly": true,
+  "rate": null,
   "fusion_rules": [
    "Fusing Kraken Shard with Water Category."
   ],
@@ -9861,6 +10156,7 @@
    "Catch a Doomspiral with a Critter Capsule in the Haunted Biome of the Critter Safari."
   ],
   "obtainable_directly": true,
+  "rate": 15,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -9890,6 +10186,7 @@
    "Catch a Macaw with a Critter Capsule in the Forest Biome of the Critter Safari."
   ],
   "obtainable_directly": true,
+  "rate": 2.5,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -9917,6 +10214,7 @@
    "Caught using the Star Bait Attribute."
   ],
   "obtainable_directly": true,
+  "rate": 112,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -9947,6 +10245,7 @@
    "Obtained from Kuudra."
   ],
   "obtainable_directly": true,
+  "rate": null,
   "fusion_rules": [
    "Fusing Kraken Shard with Bird Family."
   ],
@@ -9980,6 +10279,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Shulker Family and Epic or higher with Legendary or higher."
   ],
@@ -10017,6 +10317,7 @@
    "Obtained from Kuudra."
   ],
   "obtainable_directly": true,
+  "rate": 1.47,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -10053,15 +10354,16 @@
    "Place Hunting Traps in Matriarch's Lair."
   ],
   "obtainable_directly": true,
+  "rate": 420,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
    ""
   ],
   "fusion_examples": [
-   "Cod (Common, Water) + Kraken (Legendary, Combat)",
    "Cod (Common, Water) + Daemon (Legendary, Combat)",
-   "Cod (Common, Water) + Doomspiral (Legendary, Combat)"
+   "Cod (Common, Water) + Doomspiral (Legendary, Combat)",
+   "Howling Spirit (Common, Combat) + Kraken (Legendary, Combat)"
   ]
  },
  "SHARD_CINDER_BAT": {
@@ -10088,15 +10390,16 @@
    "Place Hunting Traps in Smoldering Tomb."
   ],
   "obtainable_directly": true,
+  "rate": 48,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
    ""
   ],
   "fusion_examples": [
-   "Cod (Common, Water) + Macaw (Legendary, Forest)",
-   "Dumpster Diver (Common, Water) + Macaw (Legendary, Forest)",
-   "Verdant (Common, Water) + Macaw (Legendary, Forest)"
+   "Fly (Common, Forest) + Macaw (Legendary, Forest)",
+   "Rabbit Mafioso (Common, Forest) + Macaw (Legendary, Forest)",
+   "Mudworm (Common, Forest) + Macaw (Legendary, Forest)"
   ]
  },
  "SHARD_MEGALITH": {
@@ -10120,6 +10423,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Tortoise Shard with Water Category and Epic or higher."
   ],
@@ -10155,6 +10459,7 @@
    "Obtained from Master Catacombs Floor VII."
   ],
   "obtainable_directly": true,
+  "rate": 5,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -10186,6 +10491,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Bird Family with Legendary or higher."
   ],
@@ -10217,6 +10523,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Shinyfish Shard with Bezal, Cinderbat, Flare, Lava Flame, Fire Eel, Bal, and Flaming Spider Shards."
   ],
@@ -10252,6 +10559,7 @@
    "Obtained from Master Catacombs Floor VII."
   ],
   "obtainable_directly": true,
+  "rate": 5,
   "fusion_rules": [
    "Fusing Power Dragon Shard with any Shard."
   ],
@@ -10285,6 +10593,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Condor Shard with Legendary or higher."
   ],
@@ -10320,6 +10629,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Queen Bee Shard with Queen Ant Shard."
   ],
@@ -10354,6 +10664,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Power Dragon Shard with Kraken Shard."
   ],
@@ -10387,6 +10698,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Blue Crab Shard with Poltergeist Family and Rare or higher."
   ],
@@ -10421,6 +10733,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Apex Dragon Shard with Kraken Shard."
   ],
@@ -10457,6 +10770,7 @@
    "Found in Helix Tree Gifts."
   ],
   "obtainable_directly": true,
+  "rate": 20.4,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -10464,8 +10778,8 @@
   ],
   "fusion_examples": [
    "Cod (Common, Water) + Cinderbat (Legendary, Forest)",
-   "Howling Spirit (Common, Combat) + Cinderbat (Legendary, Forest)",
-   "Dumpster Diver (Common, Water) + Cinderbat (Legendary, Forest)"
+   "Dumpster Diver (Common, Water) + Cinderbat (Legendary, Forest)",
+   "Hideonleaf (Common, Forest) + Cinderbat (Legendary, Forest)"
   ]
  },
  "SHARD_GALAXY_FISH": {
@@ -10486,6 +10800,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Sun Fish Shard with Sun Fish Shard."
   ],
@@ -10518,6 +10833,7 @@
   "fuse_amount": 5,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Etherdrake Shard with Jormung Shard."
   ],
@@ -10549,6 +10865,7 @@
   "fuse_amount": 2,
   "direct_methods": [],
   "obtainable_directly": false,
+  "rate": null,
   "fusion_rules": [
    "Fusing Elemental Family and Legendary with Galaxy Fish Shard."
   ],
@@ -10584,6 +10901,7 @@
    "Dropped by Primordial Broodfather."
   ],
   "obtainable_directly": true,
+  "rate": 0.8479187,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -10613,6 +10931,7 @@
    "Crafted using Designer Coffee Beans."
   ],
   "obtainable_directly": true,
+  "rate": 15,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -10648,6 +10967,7 @@
    "Place Hunting Traps in Backwater Bayou. (Underwater)."
   ],
   "obtainable_directly": true,
+  "rate": 2.686,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -10682,6 +11002,7 @@
    "Critter Safari."
   ],
   "obtainable_directly": true,
+  "rate": 10,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -10709,6 +11030,7 @@
    "Has a chance to drop when analyzing mutations using the Crop Analyzer."
   ],
   "obtainable_directly": true,
+  "rate": 7.2,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -10738,6 +11060,7 @@
    "Dropped by Tier IV/V Slayer Bosses (except Riftstalker Bloodfiend) at Slayer LVL 5."
   ],
   "obtainable_directly": true,
+  "rate": 0.9,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -10768,6 +11091,7 @@
    "Charm Timestalk Clone."
   ],
   "obtainable_directly": true,
+  "rate": 0.175824,
   "fusion_rules": [],
   "fuse_inputs": [
    "",
@@ -10797,6 +11121,35 @@
    "Catch a Wumpa with a Critter Capsule in the Icy Biome of the Critter Safari."
   ],
   "obtainable_directly": true,
+  "rate": 8.5714286,
+  "fusion_rules": [],
+  "fuse_inputs": [
+   "",
+   ""
+  ],
+  "fusion_examples": []
+ },
+ "SHARD_PACKMASTER": {
+  "shard_id": "L51",
+  "name": "Packmaster",
+  "api_id": "SHARD_PACKMASTER",
+  "attribute": "Fragment Extract",
+  "attribute_id": "fragment_extract",
+  "attribute_aliases": [],
+  "effect": "Grants a 0.25-2.5% chance for Slayer Minibosses to drop their respective Fragment.",
+  "rarity": "Legendary",
+  "skin": "e400dbacda893d4dcd6a1e74ff0dcd61b09163df26469db0a9f846732319dac0",
+  "skin_source": "item",
+  "syphonable": true,
+  "category": "Combat",
+  "type": "Combat",
+  "family": [],
+  "fuse_amount": 5,
+  "direct_methods": [
+   "Dropped by Sven Packmaster (Tier V) at Wolf Slayer LVL 7. (1% Chance)"
+  ],
+  "obtainable_directly": true,
+  "rate": null,
   "fusion_rules": [],
   "fuse_inputs": [
    "",

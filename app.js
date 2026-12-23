@@ -5,7 +5,7 @@
 
 /* Bei jedem Update hochzaehlen (dieselbe Zahl wie in index.html), damit
    Browser und GitHub Pages keine alten Dateien aus dem Cache nehmen. */
-const VERSION = "20261017d";
+const VERSION = "20261223a";
 
 const RARITIES = ["Common", "Uncommon", "Rare", "Epic", "Legendary"];
 
@@ -17,6 +17,9 @@ const LEVEL_COSTS = {
   Epic:      [1, 1, 2, 2, 3, 3, 4, 4, 5, 7],
   Legendary: [1, 1, 1, 2, 2, 2, 3, 3, 4, 5],
 };
+
+/* Dauer eines Fusions-Klicks in Stunden (0,8 s, Annahme von SkyShards). */
+const FUSE_TIME = 0.8 / 3600;
 
 const ROMAN = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"];
 
@@ -40,8 +43,11 @@ const state = {
   detailId: null,
   detailOwnedOnly: false,
   detailReadyOnly: false,
-  recipes: null,
-  recipesTried: false,
+  detailGoal: "one", // Menge beim schnellsten Weg: "one", "next" oder "max"
+  recipes: null,     // { ids, combos } aus recipes.json
+  recipesFailed: false,
+  ways: null,        // schnellster Weg je Shard, siehe computeWays()
+  browse: false,     // Stoebern ohne Profil
   rowById: new Map(),
   shardIdIndex: new Map(),
   mode: "box",       // "box" = Raster mit Koepfen, "cards" = Karten
@@ -62,8 +68,7 @@ function levelOf(count, rarity) {
     level,
     max,
     remaining: Math.max(0, max - count),
-    intoLevel: count - cum,
-    nextCost,
+    toNext: level < 10 ? cum + nextCost - count : 0,   // bis zur naechsten Stufe
   };
 }
 
@@ -255,6 +260,8 @@ function renderSummary(profile) {
 
 function renderTabs() {
   const t = state.totals;
+  // Ohne Profil gibt es nur "Alle", da braucht es keine Tabs
+  $("tabs").hidden = state.browse;
   const defs = [
     ["syphon", "Syphonbar", t.syphonable],
     ["fusable", "Jetzt fusebar", state.recipes ? (t.fusable || 0) : "\u2026"],
@@ -328,10 +335,26 @@ function islotHTML(row) {
     : "";
   const box = row.box > 0 ? `<span class="inbox${row.usable ? "" : " spent"}"></span>` : "";
   const label = `${i.name} Shard, ${i.rarity}, `
-    + (row.fusionOnly ? "nur fuers Fusen" : row.unlocked ? `Level ${row.level} von 10` : "noch nie syphont")
+    + (row.fusionOnly ? "nur fuers Fusen" : row.unlocked ? `Level ${row.level} von 10`
+      : state.browse ? i.attribute || "" : "noch nie syphont")
     + (row.box ? `, ${row.box} in der Box` : "");
-  return `<button type="button" class="islot${row.unlocked || row.fusionOnly ? "" : " is-missing"}" data-id="${esc(row.id)}" aria-label="${esc(label)}">`
+  return `<button type="button" class="islot${row.unlocked || row.fusionOnly || state.browse ? "" : " is-missing"}" data-id="${esc(row.id)}" aria-label="${esc(label)}">`
     + headHTML(i) + box + bar + cnt + `</button>`;
+}
+
+/* "noch 3 bis Level 7, 65 bis Level 10" */
+function missingText(row) {
+  return row.level < 9
+    ? `noch ${row.toNext} bis Level ${row.level + 1}, ${row.remaining} bis Level 10`
+    : `noch ${row.remaining} bis Level 10`;
+}
+
+const FREE_TEXT = "Verbraucht nur Shards, die du nicht mehr syphonen musst";
+const COSTS_TEXT = "Verbraucht Shards, die du noch syphonen koenntest";
+
+/* "Cod x5 + Newt x2 = 2x" */
+function readyText({ a, b, qty }) {
+  return `${esc(a.info.name)} &times;${need(a)} + ${esc(b.info.name)} &times;${need(b)}${qty > 1 ? ` = ${qty}x` : ""}`;
 }
 
 /* Tooltip im Stil des Spiels, letzte Zeile wie die echte Shard-Lore */
@@ -346,7 +369,10 @@ function tipHTML(row) {
     lines.push('<p class="tt-lv">Kann nicht syphont werden &mdash; nur fuers Fusen</p>');
   } else if (row.unlocked) {
     lines.push(`<p class="tt-lv">Level ${row.level}/10 &middot; ${row.count}/${row.max} Shards${
-      row.remaining ? ` &middot; noch ${row.remaining}` : " &middot; gemaxt"}</p>`);
+      row.remaining ? "" : " &middot; gemaxt"}</p>`);
+    if (row.remaining) lines.push(`<p class="tt-lv">${missingText(row)}</p>`);
+  } else if (state.browse) {
+    lines.push(`<p class="tt-lv">${row.max} Shards bis Level 10</p>`);
   } else {
     lines.push('<p class="tt-miss">Noch nie syphont</p>');
   }
@@ -362,8 +388,8 @@ function tipHTML(row) {
     // bei Fusions-Shards steht der Hinweis schon oben
   }
   if ((row.ready || []).length) {
-    const [a, b] = row.ready[0];
-    lines.push(`<p class="tt-fuse">Jetzt fusebar: ${esc(a.info.name)} &times;${need(a)} + ${esc(b.info.name)} &times;${need(b)}</p>`);
+    lines.push(`<p class="tt-fuse">Jetzt fusebar: ${readyText(row.ready[0])}</p>`);
+    lines.push(`<p class="tt-eff">${row.ready[0].free ? FREE_TEXT : COSTS_TEXT}</p>`);
   }
   lines.push(`<p class="tt-foot r-${i.rarity}">${esc(i.rarity.toUpperCase())} ${esc((i.category || "").toUpperCase())} SHARD (ID ${esc(i.shard_id)})</p>`);
   lines.push('<p class="tt-hint">Klick fuer Details und Fusionen</p>');
@@ -386,7 +412,7 @@ function cardHTML(row) {
     ? `<div class="level ${rc}">
          <span class="pips">${pips}</span>
          <span class="roman">${ROMAN[row.level] || "-"}</span>
-         <span class="level-num">${row.count}/${row.max} Shards${row.remaining ? ` &middot; noch ${row.remaining}` : " &middot; fertig"}</span>
+         <span class="level-num">${row.count}/${row.max} Shards &middot; ${row.remaining ? missingText(row) : "fertig"}</span>
        </div>`
     : "";
 
@@ -404,10 +430,9 @@ function cardHTML(row) {
   }
 
   const readyLine = (row.ready || []).length
-    ? `<p class="ready-now"><span class="ready-dot"></span>Jetzt fusebar: ${
-        esc(row.ready[0][0].info.name)} &times;${need(row.ready[0][0])} + ${
-        esc(row.ready[0][1].info.name)} &times;${need(row.ready[0][1])}${
-        row.ready.length > 1 ? ` <span class="ready-more">+${row.ready.length - 1} weitere</span>` : ""}</p>`
+    ? `<p class="ready-now" title="${row.ready[0].free ? FREE_TEXT : COSTS_TEXT}"><span class="ready-dot${
+        row.ready[0].free ? "" : " costs"}"></span>Jetzt fusebar: ${readyText(row.ready[0])}${
+        row.readyCount > 1 ? ` <span class="ready-more">+${row.readyCount - 1} weitere</span>` : ""}</p>`
     : "";
 
   const tags = [];
@@ -475,6 +500,8 @@ function visibleRows() {
   else if (sort === "rarity") rows.sort((a, b) =>
     RARITIES.indexOf(a.info.rarity) - RARITIES.indexOf(b.info.rarity) || byName(a, b));
   else if (sort === "remaining") rows.sort((a, b) => a.remaining - b.remaining || byName(a, b));
+  else if (sort === "next") rows.sort((a, b) =>
+    (a.toNext || 999) - (b.toNext || 999) || b.level - a.level || byName(a, b));
   else if (state.view === "syphon") rows.sort((a, b) =>
     a.unlocked - b.unlocked ||
     (b.levelAfter - b.level) - (a.levelAfter - a.level) || byName(a, b));
@@ -515,7 +542,7 @@ function renderGrid() {
   $("box").classList.toggle("is-cards", cards);
   $("grid").className = cards ? "cards" : "";
   $("grid").innerHTML = cards ? rows.map(cardHTML).join("") : boxHTML(rows);
-  $("legend").hidden = cards || !rows.length;
+  $("legend").hidden = cards || state.browse || !rows.length;
   hideTip();
   const active = $("fFamily").value;
   if (active) {
@@ -526,6 +553,7 @@ function renderGrid() {
   if (!rows.length && state.view === "fusable") {
     $("empty").textContent = state.recipes
       ? "Mit dem aktuellen Box-Bestand laesst sich gerade nichts fusen."
+      : state.recipesFailed ? "recipes.json laesst sich nicht laden. Seite neu laden?"
       : "Kombis werden geladen \u2026";
   } else if (!rows.length) {
     $("empty").textContent = "Nichts gefunden. Filter zuruecksetzen?";
@@ -536,7 +564,8 @@ function renderGrid() {
 }
 
 function renderAll(profile) {
-  renderSummary(profile);
+  $("summary").hidden = state.browse;
+  if (!state.browse) renderSummary(profile);
   renderTabs();
   renderGrid();
 }
@@ -573,10 +602,13 @@ function ruleText(rule) {
     .join(" + ");
 }
 
-function candidates(rule, excludeId) {
+/* partners = alle Shards, die in mindestens einer echten Kombi fuer das Ziel
+   vorkommen. Passt ein Shard zwar auf die Regel, ergibt aber mit jedem Partner
+   etwas anderes, gehoert er nicht in die Liste. */
+function candidates(rule, excludeId, partners) {
   if (!rule) return [];
   return state.rows
-    .filter((r) => r.id !== excludeId && matchesRule(rule, r.info))
+    .filter((r) => r.id !== excludeId && matchesRule(rule, r.info) && (!partners || partners.has(r.id)))
     .sort((a, b) =>
       (b.box > 0) - (a.box > 0) ||
       b.box - a.box ||
@@ -585,12 +617,12 @@ function candidates(rule, excludeId) {
       a.info.name.localeCompare(b.info.name));
 }
 
-function slotHTML(label, rule, onlyOwned, excludeId) {
+function slotHTML(label, rule, onlyOwned, excludeId, partners) {
   if (!rule) {
     return `<div class="slot"><div class="slot-h"><b>${label}</b></div>
       <p class="d-none">Kein zweiter Shard noetig.</p></div>`;
   }
-  let list = candidates(rule, excludeId);
+  let list = candidates(rule, excludeId, partners);
   const total = list.length;
   if (onlyOwned) list = list.filter((r) => r.box > 0);
 
@@ -598,7 +630,7 @@ function slotHTML(label, rule, onlyOwned, excludeId) {
     const noDirect = (r.info.direct_methods || []).length === 0;
     const st = r.box > 0
       ? `<span class="st have">${r.box}x in der Box</span>`
-      : `<span class="st">${r.unlocked ? "Lvl " + r.level : "noch nie"}</span>`;
+      : `<span class="st">${state.browse ? "" : r.unlocked ? "Lvl " + r.level : "noch nie"}</span>`;
     return `<li><button type="button" class="pick r-${r.info.rarity}" data-open="${esc(r.id)}">
       ${faceHTML(r.info)}
       <span class="nm">${esc(r.info.name)}</span>
@@ -614,78 +646,101 @@ function slotHTML(label, rule, onlyOwned, excludeId) {
   </div>`;
 }
 
-/* Fuer Shards ohne allgemeine Regel liegen die konkreten Kombis in recipes.json.
-   Die Datei ist gross, also erst beim ersten Detail-Klick holen. */
-async function loadRecipes() {
-  if (state.recipes || state.recipesTried) return;
-  state.recipesTried = true;
-  try {
-    state.recipes = await getJSON("recipes.json?v=" + VERSION);
-  } catch {
-    state.recipes = {};
+/* Alle konkreten Kombis liegen in recipes.json. Die Datei ist gross, deshalb
+   wird sie erst im Hintergrund geholt. Alle Aufrufer teilen sich ein Promise. */
+let recipesLoading = null;
+
+function loadRecipes() {
+  if (!recipesLoading) {
+    recipesLoading = getJSON("recipes.json?v=" + VERSION).then(
+      (data) => { state.recipes = data; state.recipesFailed = false; },
+      () => { state.recipesFailed = true; recipesLoading = null; });   // naechster Aufruf versucht es neu
+  }
+  return recipesLoading;
+}
+
+/* Geht alle Kombis eines Ziel-Shards durch: fn(a, b, Menge). a und b sind
+   Positionen in state.recipes.ids. */
+function eachCombo(id, fn) {
+  const byQty = (state.recipes && state.recipes.combos[id]) || {};
+  for (const [qty, groups] of Object.entries(byQty)) {
+    for (const g of groups) {
+      for (let k = 1; k < g.length; k++) fn(g[0], g[k], Number(qty));
+    }
   }
 }
 
+/* Position in state.recipes.ids -> Zeile des aktiven Profils */
+function recipeRows() {
+  if (!state.recipes) return [];
+  return state.recipes.ids.map((sid) => state.rowById.get(state.shardIdIndex.get(sid)));
+}
+
+function partnersOf(id) {
+  if (!state.recipes) return null;
+  const rows = recipeRows();
+  const out = new Set();
+  eachCombo(id, (a, b) => {
+    if (rows[a]) out.add(rows[a].id);
+    if (rows[b]) out.add(rows[b].id);
+  });
+  return out;
+}
+
+const raritySum = (c) => RARITIES.indexOf(c.a.info.rarity) + RARITIES.indexOf(c.b.info.rarity);
+
 function comboList(id) {
-  const raw = (state.recipes || {})[id];
-  if (!raw) return [];
-  const byShardId = state.shardIdIndex;
-  return raw.map(([a, b, qty]) => {
-    const ra = state.rowById.get(byShardId.get(a));
-    const rb = state.rowById.get(byShardId.get(b));
-    if (!ra || !rb) return null;
-    // "bereit" heisst: genug Stueck von beiden Zutaten fuer eine Fusion
-    const same = ra.id === rb.id;
-    const ready = same ? haveEnough(ra, 2) : haveEnough(ra, 1) && haveEnough(rb, 1);
-    return { a: ra, b: rb, qty: qty || 1, ready, half: !ready && (ra.box > 0 || rb.box > 0) };
-  }).filter(Boolean).sort((x, y) =>
-    y.ready - x.ready ||
-    y.half - x.half ||
-    (RARITIES.indexOf(x.a.info.rarity) + RARITIES.indexOf(x.b.info.rarity)) -
-    (RARITIES.indexOf(y.a.info.rarity) + RARITIES.indexOf(y.b.info.rarity)) ||
+  const rows = recipeRows();
+  const list = [];
+  eachCombo(id, (x, y, qty) => {
+    const a = rows[x], b = rows[y];
+    if (!a || !b) return;
+    const ready = canFuse(a, b);
+    list.push({
+      a, b, qty, ready,
+      free: ready && isFree(a, b),
+      half: !ready && (a.box > 0 || b.box > 0),
+    });
+  });
+  return list.sort((x, y) =>
+    y.ready - x.ready || y.free - x.free || y.half - x.half ||
+    raritySum(x) - raritySum(y) ||
     x.a.info.name.localeCompare(y.a.info.name));
 }
 
 /* Was laesst sich mit dem aktuellen Box-Bestand sofort fusen?
-   Pro Zutat wird ihre eigene fuse_amount-Menge verbraucht (2 oder 5 Stueck). */
+   Pro Zutat wird ihre eigene fuse_amount-Menge verbraucht (2 oder 5 Stueck),
+   zweimal derselbe Shard braucht die doppelte Menge. */
 function need(row) {
   return Number(row.info.fuse_amount) || 1;
 }
 
-function haveEnough(row, times) {
-  return row.box >= need(row) * times;
+function covers(stock, a, b) {
+  return a.id === b.id
+    ? stock(a) >= need(a) * 2
+    : stock(a) >= need(a) && stock(b) >= need(b);
 }
 
+/* Box-Shards, die beim Syphonen nichts mehr bringen */
+const surplus = (row) => row.box - row.usable;
+
+const canFuse = (a, b) => covers((r) => r.box, a, b);
+const isFree = (a, b) => covers(surplus, a, b);
+
 function computeFusable() {
-  const box = state.rows.filter((r) => r.box > 0);
+  const rows = recipeRows();
   let count = 0;
 
   for (const row of state.rows) {
     const ready = [];
-    const [r1, r2] = row.info.fuse_inputs || ["", ""];
-
-    if (r1) {
-      for (const a of box) {
-        if (a.id === row.id || !matchesRule(r1, a.info)) continue;
-        for (const b of box) {
-          if (b.id === row.id || !matchesRule(r2 || r1, b.info)) continue;
-          const same = a.id === b.id;
-          if (!haveEnough(a, same ? 2 : 1) || (!same && !haveEnough(b, 1))) continue;
-          ready.push([a, b]);
-          if (ready.length >= 6) break;
-        }
-        if (ready.length >= 6) break;
-      }
-    } else {
-      for (const c of comboList(row.id)) {
-        const same = c.a.id === c.b.id;
-        if (!haveEnough(c.a, same ? 2 : 1) || (!same && !haveEnough(c.b, 1))) continue;
-        ready.push([c.a, c.b]);
-        if (ready.length >= 6) break;
-      }
-    }
-
-    row.ready = ready;
+    eachCombo(row.id, (x, y, qty) => {
+      const a = rows[x], b = rows[y];
+      if (a && b && canFuse(a, b)) ready.push({ a, b, qty, free: isFree(a, b) });
+    });
+    // Zuerst, was keinen Syphon-Fortschritt kostet
+    ready.sort((x, y) => y.free - x.free || y.qty - x.qty || raritySum(x) - raritySum(y));
+    row.ready = ready.slice(0, 6);
+    row.readyCount = ready.length;
     if (ready.length) count++;
   }
 
@@ -693,8 +748,128 @@ function computeFusable() {
   return count;
 }
 
-function ingredientHTML(r) {
-  const st = r.box > 0 ? `<span class="ing-box">${r.box}x</span>` : "";
+/* ---------- Schnellster Weg ---------- */
+
+/* Kosten = Stunden pro Shard. Direkt: 1 / Rate. Fusion: Kosten der Zutaten plus
+   Klickzeit, geteilt durch die Ausbeute. Wird so lange verbessert, bis sich nichts
+   mehr aendert (Bellman-Ford). Haengt nur an den Daten, nicht am Profil.
+   Kreise kann es nicht geben: ein Shard ist immer teurer als jede seiner Zutaten. */
+function computeWays() {
+  if (state.ways || !state.recipes) return state.ways;
+  const ids = state.recipes.ids.map((sid) => state.shardIdIndex.get(sid));
+  const infos = ids.map((id) => state.db[id]);
+  const cost = infos.map((i) => (i.rate > 0 ? 1 / i.rate : Infinity));
+  const batch = infos.map((i) => Number(i.fuse_amount) || 1);
+  const via = ids.map(() => null);
+
+  for (let changed = true; changed;) {
+    changed = false;
+    ids.forEach((id, t) => eachCombo(id, (a, b, qty) => {
+      const c = (cost[a] * batch[a] + cost[b] * batch[b] + FUSE_TIME) / qty;
+      if (c < cost[t] * (1 - 1e-9)) {
+        cost[t] = c;
+        via[t] = { a: ids[a], b: ids[b], qty };
+        changed = true;
+      }
+    }));
+  }
+  state.ways = new Map(ids.map((id, n) => [id, { cost: cost[n], via: via[n] }]));
+  return state.ways;
+}
+
+/* Einkaufsliste und Fusions-Schritte fuer n Stueck. Ueberschuss aus der Box wird
+   angerechnet. Vom teuersten zum billigsten Shard abgearbeitet ist der Bedarf
+   einer Zutat immer komplett bekannt, bevor sie dran ist. */
+function planWay(id, n) {
+  const ways = computeWays();
+  const want = new Map([[id, n]]);
+  const hunt = [], fuse = [], stock = [];
+  let hours = 0;
+
+  while (want.size) {
+    const next = [...want.keys()].reduce((x, y) => (ways.get(y).cost > ways.get(x).cost ? y : x));
+    let left = want.get(next);
+    want.delete(next);
+    const row = state.rowById.get(next);
+    const way = ways.get(next);
+
+    const have = next === id ? 0 : Math.min(left, surplus(row));
+    if (have) stock.push({ row, n: have });
+    left -= have;
+    if (!left) continue;
+
+    if (!way.via) {
+      const h = left / row.info.rate;
+      hours += h;
+      hunt.push({ row, n: left, hours: h });
+      continue;
+    }
+    const { a, b, qty } = way.via;
+    const times = Math.ceil(left / qty);
+    hours += times * FUSE_TIME;
+    fuse.push({ row, times, qty, a: state.rowById.get(a), b: state.rowById.get(b) });
+    for (const x of [a, b]) {
+      want.set(x, (want.get(x) || 0) + times * need(state.rowById.get(x)));
+    }
+  }
+  hunt.sort((x, y) => y.hours - x.hours);
+  return { hunt, stock, fuse: fuse.reverse(), hours };
+}
+
+function timeText(h) {
+  if (h * 60 < 1) return "unter 1 min";
+  if (h < 1) return `ca. ${Math.round(h * 60)} min`;
+  return `ca. ${h.toLocaleString("de-DE", { maximumFractionDigits: h < 10 ? 1 : 0 })} h`;
+}
+
+/* Wie viele Stueck braucht man? Was schon syphonbar in der Box liegt, ist abgezogen. */
+function wayGoals(row) {
+  const goals = [["one", "1 Shard", 1]];
+  if (row.fusionOnly) return goals;
+  const lv = levelOf((row.count || 0) + row.usable, row.info.rarity);
+  if (lv.toNext > 1 && lv.level < 9) goals.push(["next", `Level ${lv.level + 1} (${lv.toNext}x)`, lv.toNext]);
+  if (lv.remaining > 1) goals.push(["max", `Level 10 (${lv.remaining}x)`, lv.remaining]);
+  return goals;
+}
+
+function wayHTML(row) {
+  const way = computeWays() && computeWays().get(row.id);
+  if (!way || !way.via) return "";       // selbst jagen ist am schnellsten, oder kein Weg bekannt
+
+  const goals = wayGoals(row);
+  const goal = goals.find(([key]) => key === state.detailGoal) || goals[0];
+  const plan = planWay(row.id, goal[2]);
+  const item = (r, n, note) =>
+    `<li class="combo"><span class="way-n">${n}x</span>${ingredientHTML(r, false)}${note ? `<span class="qty">${note}</span>` : ""}</li>`;
+
+  const block = (title, items, cls = "") => items.length
+    ? `<p class="way-h">${title}</p><ul class="combo-list way${cls}">${items.join("")}</ul>` : "";
+
+  // Dungeon-, Kuudra- und Boss-Shards haben teils keine Rate im Datensatz
+  const noRate = plan.fuse.filter((x) => (x.row.info.direct_methods || []).length && !x.row.info.rate)
+    .map((x) => esc(x.row.info.name));
+
+  return `<div class="d-block">
+    <h3>Schnellster Weg</h3>
+    <div class="way-top">
+      ${goals.length > 1 ? `<div class="viewswitch" role="group" aria-label="Ziel">${goals.map(([key, label]) =>
+        `<button type="button" data-goal="${key}" aria-pressed="${key === goal[0]}">${label}</button>`).join("")}</div>` : ""}
+      <span class="way-sum">${timeText(plan.hours)}${
+        row.info.rate ? `, selbst jagen ${timeText(goal[2] / row.info.rate)}` : ""}</span>
+    </div>
+    ${block("Aus deiner Box (Ueberschuss)", plan.stock.map((x) => item(x.row, x.n)))}
+    ${block("Jagen", plan.hunt.map((x) => item(x.row, x.n, timeText(x.hours))))}
+    ${block("Fusen, in dieser Reihenfolge", plan.fuse.map((x) => `<li class="combo">
+      <span class="way-n">${x.times}x</span>${ingredientHTML(x.a, false, need(x.a))}<span class="plus">+</span>${
+        ingredientHTML(x.b, false, need(x.b))}<span class="plus">=</span>${ingredientHTML(x.row, false, x.qty)}</li>`), " steps")}
+    ${noRate.length ? `<p class="way-note">${noRate.join(", ")} gibt es auch direkt, aber ohne bekannte Rate. Hier ist deshalb nur die Fusion gerechnet. Wer den Shard sowieso bekommt, ist schneller.</p>` : ""}
+    <p class="d-none way-note">Zeiten sind Bestwerte aus dem SkyShards-Datensatz (Top-Ausruestung, ohne Hunting Fortune). Zum Vergleichen gut, als Prognose zu optimistisch.</p>
+  </div>`;
+}
+
+function ingredientHTML(r, showBox = true, amount = 0) {
+  const st = amount ? `<span class="ing-n">&times;${amount}</span>`
+    : showBox && r.box > 0 ? `<span class="ing-box">${r.box}x</span>` : "";
   return `<button type="button" class="ing r-${r.info.rarity}" data-open="${esc(r.id)}">${faceHTML(r.info)}<span class="ing-nm">${esc(r.info.name)}</span>${st}</button>`;
 }
 
@@ -708,13 +883,14 @@ function combosHTML(id, onlyReady) {
   const shown = list.slice(0, CAP);
   const items = shown.map((c) => `<li class="combo${c.ready ? " is-ready" : ""}">
       ${ingredientHTML(c.a)}<span class="plus">+</span>${ingredientHTML(c.b)}
+      ${c.free ? `<span class="free" title="${FREE_TEXT}">Ueberschuss</span>` : ""}
       ${c.qty > 1 ? `<span class="qty">= ${c.qty}x</span>` : ""}
     </li>`).join("");
 
   return `<div class="d-block">
     <h3>Alle Kombis, die diesen Shard ergeben</h3>
-    <label class="d-filter"><input type="checkbox" id="readyOnly" ${onlyReady ? "checked" : ""}>
-      <span>Nur Kombis, die ich mit meiner Box sofort fusen kann</span></label>
+    ${state.browse ? "" : `<label class="d-filter"><input type="checkbox" id="readyOnly" ${onlyReady ? "checked" : ""}>
+      <span>Nur Kombis, die ich mit meiner Box sofort fusen kann</span></label>`}
     <p class="d-none">${onlyReady ? `${list.length} von ${total}` : `${total} Kombis`}${
       list.length > CAP ? ` &middot; zeigt die ersten ${CAP}` : ""}</p>
     ${items ? `<ul class="combo-list">${items}</ul>`
@@ -723,20 +899,22 @@ function combosHTML(id, onlyReady) {
 }
 
 function openDetail(id) {
-  const row = state.rows.find((r) => r.id === id);
+  const row = state.rowById.get(id);
   if (!row) return;
+  const jumped = state.detailId !== id;
   state.detailId = id;
 
   const i = row.info;
   const rc = "r-" + i.rarity;
   const [r1, r2] = i.fuse_inputs || ["", ""];
-  const onlyOwned = state.detailOwnedOnly;
+  const onlyOwned = state.detailOwnedOnly && !state.browse;
   const direct = i.direct_methods || [];
 
   const status = row.fusionOnly
     ? "Kann nicht syphont werden &mdash; nur fuers Fusen"
     : row.unlocked
-    ? `Level ${ROMAN[row.level]} &middot; ${row.count}/${row.max} Shards${row.remaining ? ` &middot; noch ${row.remaining}` : " &middot; fertig"}`
+    ? `Level ${row.level}/10 &middot; ${row.count}/${row.max} Shards &middot; ${row.remaining ? missingText(row) : "fertig"}`
+    : state.browse ? `${row.max} Shards bis Level 10`
     : "Noch nie syphont";
 
   const parts = [`
@@ -758,20 +936,24 @@ function openDetail(id) {
       ${direct.map((m) => `<p class="how">&bull; ${esc(m)}</p>`).join("")}</div></div>`);
   }
 
+  parts.push(wayHTML(row));
+
   if (r1 || r2) {
+    const partners = partnersOf(id);
     parts.push(`<div class="d-block">
       <h3>Fusion</h3>
       <div class="d-lore">${(i.fusion_rules || []).map((x) => `<p class="rule">&bull; ${esc(x)}</p>`).join("")}</div>
-      <label class="d-filter"><input type="checkbox" id="ownedOnly" ${onlyOwned ? "checked" : ""}>
-        <span>Nur zeigen, was in meiner Box liegt</span></label>
+      ${state.browse ? "" : `<label class="d-filter"><input type="checkbox" id="ownedOnly" ${onlyOwned ? "checked" : ""}>
+        <span>Nur zeigen, was in meiner Box liegt</span></label>`}
       <div class="slots">
-        ${slotHTML("Slot 1", r1, onlyOwned, id)}
-        ${slotHTML("Slot 2", r2, onlyOwned, id)}
+        ${slotHTML("Slot 1", r1, onlyOwned, id, partners)}
+        ${slotHTML("Slot 2", r2, onlyOwned, id, partners)}
       </div>
+      <p class="d-none" style="margin-top:.7rem">Nicht jede Paarung klappt: Passt sie auch auf eine andere Fusion, kann die Vorrang haben. Was wirklich geht, steht unten in der Kombi-Liste.</p>
     </div>`);
   }
 
-  const combos = combosHTML(id, state.detailReadyOnly);
+  const combos = combosHTML(id, state.detailReadyOnly && !state.browse);
   if (combos) {
     if (!(r1 || r2)) {
       parts.push('<div class="d-block"><h3>Fusion</h3>' +
@@ -779,6 +961,10 @@ function openDetail(id) {
         'er entsteht nur aus festen Kombinationen.</p></div>');
     }
     parts.push(combos);
+  } else if (!state.recipes) {
+    parts.push(`<div class="d-block"><p class="d-none">${state.recipesFailed
+      ? "recipes.json laesst sich nicht laden, die Kombis fehlen deshalb."
+      : "Kombis werden geladen \u2026"}</p></div>`);
   } else if (!(r1 || r2) && !direct.length) {
     parts.push('<div class="d-block"><p class="d-none">Fuer diesen Shard ist keine Fusion hinterlegt.</p></div>');
   }
@@ -791,8 +977,9 @@ function openDetail(id) {
   $("detailBody").innerHTML = parts.join("");
   const dlg = $("detail");
   if (!dlg.open) dlg.showModal();
+  if (jumped) dlg.scrollTop = 0;
 
-  if (!state.recipes && !i.fuse_inputs[0]) {
+  if (!state.recipes && !state.recipesFailed) {
     loadRecipes().then(() => { if (state.detailId === id) openDetail(id); });
   }
 }
@@ -802,7 +989,7 @@ function openDetail(id) {
 function downloadCSV() {
   const rows = visibleRows();
   const head = ["Shard", "Rarity", "Kategorie", "Attribut-Bereich", "Familie", "Attribut",
-    "Level", "Syphont", "Max", "Fehlend", "In Box", "Direkt erhaeltlich",
+    "Level", "Syphont", "Max", "Bis naechstes Level", "Fehlend", "In Box", "Direkt erhaeltlich",
     "Beschaffung", "Fusions-Regel", "Fusion Beispiel"];
 
   const cell = (v) => `"${String(v == null ? "" : v).replace(/"/g, '""')}"`;
@@ -815,6 +1002,7 @@ function downloadCSV() {
       i.name + " Shard", i.rarity, i.category, i.type || "", (i.family || []).join(", "),
       i.attribute || "",
       r.unlocked ? r.level : "", r.unlocked ? r.count : "", r.max,
+      r.fusionOnly ? "" : r.toNext,
       r.fusionOnly ? "" : r.unlocked ? r.remaining : r.max, r.box,
       direct.length ? "Ja" : "Nein - nur Fusion",
       direct.join(" | "),
@@ -909,6 +1097,21 @@ function showProfile(index) {
     say("In diesem Profil liegen keine Daten fuer den Account.", "err");
     return;
   }
+  if (state.browse) { state.browse = false; state.view = "progress"; }
+  showMember(member, profile);
+}
+
+/* Alle Shards ohne Profil ansehen: wie ein leeres Profil, nur ohne Fortschritt. */
+function showBrowse() {
+  state.browse = true;
+  state.view = "all";
+  say("");
+  showMember({}, null);
+  $("results").hidden = false;
+  $("results").scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+function showMember(member, profile) {
   state.rows = buildRows(member);
   computeFusable();
   renderAll(profile);
@@ -1030,6 +1233,7 @@ function explain(err) {
   window.addEventListener("scroll", hideTip, { passive: true });
 
   $("lookup").addEventListener("submit", lookup);
+  $("browse").addEventListener("click", showBrowse);
   $("csv").addEventListener("click", downloadCSV);
   $("profileSelect").addEventListener("change", (e) => showProfile(Number(e.target.value)));
 
@@ -1078,6 +1282,8 @@ function explain(err) {
   $("detailBody").addEventListener("click", (e) => {
     const pick = e.target.closest(".pick, .ing");
     if (pick) { openDetail(pick.dataset.open); return; }
+    const goal = e.target.closest("[data-goal]");
+    if (goal) { state.detailGoal = goal.dataset.goal; openDetail(state.detailId); }
   });
   $("detailBody").addEventListener("change", (e) => {
     if (e.target.id === "ownedOnly") {
@@ -1090,6 +1296,7 @@ function explain(err) {
     }
   });
   $("detailClose").addEventListener("click", () => $("detail").close());
+  $("detail").addEventListener("close", () => { state.detailId = null; });
   $("detail").addEventListener("click", (e) => {
     if (e.target === $("detail")) $("detail").close();   // Klick auf den Hintergrund
   });

@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://textures.minecraft.net">
 <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Chakra+Petch:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261017d">
+<link rel="stylesheet" href="style.css?v=20261223a">
 </head>
 <body>
 
@@ -37,6 +37,8 @@
         <input type="checkbox" id="remember" checked>
         <span>Key auf diesem Geraet merken</span>
       </label>
+
+      <p class="nokey">Kein Key zur Hand? <button type="button" class="linkish" id="browse">Alle Shards ohne Profil ansehen</button></p>
 
       <p class="status" id="status" role="status" aria-live="polite"></p>
     </div>
@@ -91,7 +93,8 @@
       <option value="default">Auto-Sortierung</option>
       <option value="name">Name A&ndash;Z</option>
       <option value="rarity">Rarity</option>
-      <option value="remaining">Fast fertig zuerst</option>
+      <option value="next">Naechstes Level zuerst</option>
+      <option value="remaining">Level 10 zuerst</option>
     </select>
   </section>
 
@@ -131,6 +134,6 @@
   <p class="foot-meta"><span id="dbCount"></span> Shards in der Datenbank &middot; nicht mit Hypixel oder Mojang affiliiert</p>
 </footer>
 
-<script src="app.js?v=20261017d"></script>
+<script src="app.js?v=20261223a"></script>
 </body>
 </html>
