@@ -42,6 +42,7 @@
 }
 
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
 html { -webkit-text-size-adjust: 100%; }
 
 body {
@@ -387,6 +388,7 @@ input:focus-visible, select:focus-visible, button:focus-visible {
   cursor: pointer;
 }
 .remember input { accent-color: var(--legendary); }
+.nokey { margin: .7rem 0 0; font-size: .9rem; color: var(--text-dim); }
 
 .status { margin: 1.1rem 0 0; font-size: .9rem; min-height: 1.4rem; }
 .status.err { color: var(--warn); }
@@ -767,6 +769,7 @@ button.tag:hover, button.tag[aria-pressed="true"] { border-color: var(--edge-lit
   border-radius: 50%;
   background: var(--good);
 }
+.ready-dot.costs { background: var(--legendary); }
 .ready-more { color: #6f9a74; }
 
 @keyframes rise {
@@ -935,6 +938,25 @@ button.tag:hover, button.tag[aria-pressed="true"] { border-color: var(--edge-lit
 .ing:hover .ing-nm { text-decoration: underline; }
 .ing-nm { overflow: hidden; text-overflow: ellipsis; }
 .ing-box { font-size: .74rem; color: var(--good); }
+.ing-n { font-size: .84rem; color: var(--text-bright); }
+.combo .free { margin-left: auto; font-size: .74rem; color: var(--good); white-space: nowrap; }
+.combo .free + .qty { margin-left: 0; }
+
+/* Schnellster Weg */
+.way-top { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; }
+.way-sum { font-size: .95rem; color: var(--text-bright); }
+.way-h { margin: .9rem 0 .3rem; font-size: .88rem; color: var(--text-dim); }
+.way-n {
+  min-width: 2.6rem;
+  font-family: "JetBrains Mono", monospace;
+  font-size: .86rem;
+  color: var(--legendary);
+  text-align: right;
+}
+.combo-list.way { max-height: none; }
+.combo-list.way.steps { grid-template-columns: 1fr; }
+.combo-list.way.steps .combo { flex-wrap: wrap; }
+.way-note { margin: .8rem 0 0; font-size: .9rem; }
 
 /* ---------- Fuss ---------- */
 
